@@ -1,0 +1,293 @@
+{
+  "schema": "slj_template/1",
+  "id": "T-002",
+  "source_form": "SLJ-1-07",
+  "title_zh": "曲水朝堂格",
+  "title_ru": "Извилистая вода, обращённая к залу",
+  "crop": "../crops/SLJ-1-07.png",
+  "caption": "../captions/SLJ-1-07.md",
+  "canvas": {
+    "units": "доли холста 0…1, ось Y вниз, север рисунка — верх"
+  },
+  "channel_width": 0.03,
+  "reading": "曲水朝堂: вода входит извилистым меандром и «склоняется» перед залом — вложенные дуги обнимают центральный остров с двух сторон, 穴 стоит на острове лицом к воде. Чем больше слоёв обнимания, тем выше ступень серии: 曲水單纏格 (одно обнимание) → 曲水朝堂格 (два-три) → 九曲朝堂格 (девять колен).",
+  "series": {
+    "same_form": [
+      "SLJ-1-08",
+      "SLJ-1-09",
+      "SLJ-1-10",
+      "SLJ-1-11",
+      "SLJ-1-13"
+    ],
+    "higher": [
+      "SLJ-X3-18 九曲朝堂格"
+    ],
+    "lower": [
+      "SLJ-1-12",
+      "SLJ-1-14",
+      "SLJ-1-15",
+      "SLJ-1-16",
+      "SLJ-1-17 曲水單纏格"
+    ]
+  },
+  "embrace_layers": 3,
+  "nodes": [
+    {
+      "id": "entry",
+      "kind": "entry",
+      "x": 0.3,
+      "y": 0.04,
+      "label": "вход"
+    },
+    {
+      "id": "m1",
+      "kind": "bend",
+      "x": 0.45,
+      "y": 0.07
+    },
+    {
+      "id": "m2",
+      "kind": "bend",
+      "x": 0.55,
+      "y": 0.15
+    },
+    {
+      "id": "m3",
+      "kind": "bend",
+      "x": 0.44,
+      "y": 0.21
+    },
+    {
+      "id": "m4",
+      "kind": "bend",
+      "x": 0.41,
+      "y": 0.24
+    },
+    {
+      "id": "bridge",
+      "kind": "confluence",
+      "x": 0.47,
+      "y": 0.26,
+      "label": "развилка на дуги"
+    },
+    {
+      "id": "left_tip",
+      "kind": "bend",
+      "x": 0.367,
+      "y": 0.842
+    },
+    {
+      "id": "right_tip",
+      "kind": "bend",
+      "x": 0.573,
+      "y": 0.842
+    },
+    {
+      "id": "outlet",
+      "kind": "outlet",
+      "x": 0.28,
+      "y": 0.97,
+      "label": "выход"
+    },
+    {
+      "id": "xue",
+      "kind": "xue",
+      "x": 0.47,
+      "y": 0.56,
+      "label": "穴"
+    }
+  ],
+  "edges": [
+    {
+      "id": "meander",
+      "role": "entry",
+      "width": 0.03,
+      "points": [
+        [
+          0.3,
+          0.04
+        ],
+        [
+          0.37,
+          0.05
+        ],
+        [
+          0.45,
+          0.07
+        ],
+        [
+          0.52,
+          0.1
+        ],
+        [
+          0.55,
+          0.15
+        ],
+        [
+          0.5,
+          0.19
+        ],
+        [
+          0.44,
+          0.21
+        ],
+        [
+          0.41,
+          0.24
+        ],
+        [
+          0.44,
+          0.26
+        ],
+        [
+          0.47,
+          0.26
+        ]
+      ]
+    },
+    {
+      "id": "bridge",
+      "role": "embrace",
+      "embrace_layer": 1,
+      "width": 0.03,
+      "arc": {
+        "center": [
+          0.47,
+          0.56
+        ],
+        "radius": 0.3,
+        "from_deg": 250,
+        "to_deg": 290
+      }
+    },
+    {
+      "id": "embrace_left_1",
+      "role": "embrace",
+      "embrace_layer": 1,
+      "side": "left",
+      "width": 0.028,
+      "arc": {
+        "center": [
+          0.47,
+          0.56
+        ],
+        "radius": 0.3,
+        "from_deg": 250,
+        "to_deg": 110
+      }
+    },
+    {
+      "id": "embrace_right_1",
+      "role": "embrace",
+      "embrace_layer": 1,
+      "side": "right",
+      "width": 0.028,
+      "arc": {
+        "center": [
+          0.47,
+          0.56
+        ],
+        "radius": 0.3,
+        "from_deg": 290,
+        "to_deg": 430
+      }
+    },
+    {
+      "id": "embrace_left_2",
+      "role": "embrace",
+      "embrace_layer": 2,
+      "side": "left",
+      "width": 0.024,
+      "arc": {
+        "center": [
+          0.47,
+          0.56
+        ],
+        "radius": 0.235,
+        "from_deg": 250,
+        "to_deg": 110
+      }
+    },
+    {
+      "id": "embrace_right_2",
+      "role": "embrace",
+      "embrace_layer": 2,
+      "side": "right",
+      "width": 0.024,
+      "arc": {
+        "center": [
+          0.47,
+          0.56
+        ],
+        "radius": 0.235,
+        "from_deg": 290,
+        "to_deg": 430
+      }
+    },
+    {
+      "id": "embrace_left_3",
+      "role": "embrace",
+      "embrace_layer": 3,
+      "side": "left",
+      "width": 0.02,
+      "arc": {
+        "center": [
+          0.47,
+          0.56
+        ],
+        "radius": 0.17,
+        "from_deg": 250,
+        "to_deg": 110
+      }
+    },
+    {
+      "id": "embrace_right_3",
+      "role": "embrace",
+      "embrace_layer": 3,
+      "side": "right",
+      "width": 0.02,
+      "arc": {
+        "center": [
+          0.47,
+          0.56
+        ],
+        "radius": 0.17,
+        "from_deg": 290,
+        "to_deg": 430
+      }
+    },
+    {
+      "id": "outlet",
+      "role": "outlet",
+      "width": 0.028,
+      "points": [
+        [
+          0.47,
+          0.86
+        ],
+        [
+          0.42,
+          0.9
+        ],
+        [
+          0.35,
+          0.94
+        ],
+        [
+          0.28,
+          0.97
+        ]
+      ]
+    },
+    {
+      "id": "xue",
+      "role": "xue",
+      "points": [
+        [
+          0.47,
+          0.56
+        ]
+      ]
+    }
+  ]
+}
