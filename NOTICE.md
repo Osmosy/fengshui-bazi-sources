@@ -31,3 +31,12 @@ Source Library, https://sourcelibrary.org/book/<slug>.
    поэтому NC-SA к навыку не применяется.
 
 Полный текст лицензии — `LICENSE.md` (Attribution 4.0 International).
+
+## Вырезки 水龍經 (shuilongjing/crops/)
+
+Файлы `shuilongjing/crops/*.png` — вырезки страниц скана archive.org
+(details/20260509_20260509_0800): воспроизведение общественного текста XVII века
+(水龍經 / 續水龍經). Лицензия на скан в айтеме не указана; **CC BY 4.0 репозитория
+на вырезки не распространяется** — они приводятся как reproduction of public-domain
+material с указанием источника. Транскрипции и указатель (`index*.yaml`, `captions/`,
+`for_templates/`) — наш текст под CC BY 4.0.

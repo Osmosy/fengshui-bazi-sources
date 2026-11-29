@@ -1,0 +1,713 @@
+# 水龍經 (1624) — индекс рисунков, участок A: листья 0002–0031
+# Нормированные координаты bbox (x0,y0,x1,y1), поле 3% добавляется инструментом.
+
+- id: SLJ-J1-1
+  volume: "卷一"
+  leaf: 4
+  page: "5"
+  title_zh: "幹水城垣格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-4-1.md
+  crop: crops/SLJ-A-4-1.png
+  kind_hint: river
+  bbox: "0.55,0.07,0.99,0.50"
+  juan_marker: "卷一 九"
+  notes: "Верхняя половина листа. Нижняя половина — только текст; маркер читался как 卷二十[?], по непрерывной нумерации страниц 卷一 (5–12 на листьях 2–5) следует считать 卷一 十."
+
+- id: SLJ-J1-2
+  volume: "卷一"
+  leaf: 5
+  page: "6"
+  title_zh: "幹水散氣格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-5-1.md
+  crop: crops/SLJ-A-5-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.51"
+  juan_marker: "卷一 十一"
+  notes: "Верхняя половина листа. Слева от диаграммы пояснительный абзац (此局輸水斜行…), не транскрибирован."
+
+- id: SLJ-J1-3
+  volume: "卷一"
+  leaf: 5
+  page: "6"
+  title_zh: "枝水交界格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-5-2.png
+  kind_hint: confluence
+  bbox: "0.50,0.575,0.99,0.99"
+  juan_marker: "卷一 十二"
+  notes: "Нижняя половина листа. У верхнего конца реки один нечитаемый знак [?]; внутри дуг — точка (место 穴) без текста. Слева пояснительный абзац (與前倒左…), не транскрибирован."
+
+- id: SLJ-J1-4
+  volume: "卷一"
+  leaf: 6
+  page: "7"
+  title_zh: "支水交界格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-6-1.png
+  kind_hint: confluence
+  bbox: "0.50,0.09,0.99,0.50"
+  juan_marker: "卷一 十三"
+  notes: "Верхняя половина листа. Внутри — только точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-5
+  volume: "卷一"
+  leaf: 6
+  page: "7"
+  title_zh: "支水交界格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-6-2.png
+  kind_hint: confluence
+  bbox: "0.50,0.575,0.99,0.99"
+  juan_marker: "卷一 十四"
+  notes: "Нижняя половина листа. Внутри — только точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-6
+  volume: "卷一"
+  leaf: 7
+  page: "8"
+  title_zh: "支水交界格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-7-1.png
+  kind_hint: confluence
+  bbox: "0.50,0.09,0.99,0.51"
+  juan_marker: "卷一 十五"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-7
+  volume: "卷一"
+  leaf: 7
+  page: "8"
+  title_zh: "曲水朝堂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-7-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 十六"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-8
+  volume: "卷一"
+  leaf: 8
+  page: "9"
+  title_zh: "曲水朝堂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-8-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.51"
+  juan_marker: "卷一 十七"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-9
+  volume: "卷一"
+  leaf: 8
+  page: "9"
+  title_zh: "曲水朝堂格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-8-2.md
+  crop: crops/SLJ-A-8-2.png
+  kind_hint: river
+  bbox: "0.50,0.545,0.99,0.99"
+  juan_marker: "卷一 十八"
+  notes: "Нижняя половина листа. Знаки направления течения у концов реки. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-10
+  volume: "卷一"
+  leaf: 9
+  page: "10"
+  title_zh: "曲水朝堂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-9-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 十九"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-11
+  volume: "卷一"
+  leaf: 9
+  page: "10"
+  title_zh: "曲水朝堂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-9-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 二十"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-12
+  volume: "卷一"
+  leaf: 10
+  page: "11"
+  title_zh: "曲水單纏格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-10-1.md
+  crop: crops/SLJ-A-10-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.50"
+  juan_marker: "卷一 二十一"
+  notes: "Верхняя половина листа. Знаки направления: 來 сверху, 去 у левого выхода. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-13
+  volume: "卷一"
+  leaf: 10
+  page: "11"
+  title_zh: "曲水朝堂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-10-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 二十二"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-14
+  volume: "卷一"
+  leaf: 11
+  page: "12"
+  title_zh: "曲水單纏格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-11-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 二十三"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-15
+  volume: "卷一"
+  leaf: 11
+  page: "12"
+  title_zh: "曲水單纏格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-11-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 二十四"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-16
+  volume: "卷一"
+  leaf: 12
+  page: "13"
+  title_zh: "曲水單纏格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-12-1.md
+  crop: crops/SLJ-A-12-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 二十五"
+  notes: "Верхняя половина листа. Знаки направления: 來 сверху, 去 справа. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-17
+  volume: "卷一"
+  leaf: 12
+  page: "13"
+  title_zh: "曲水單纏格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-12-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 二十六"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-18
+  volume: "卷一"
+  leaf: 13
+  page: "14"
+  title_zh: "兩水夾纏格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-13-1.md
+  crop: crops/SLJ-A-13-1.png
+  kind_hint: confluence
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 二十七"
+  notes: "Верхняя половина листа. Знаки направления у концов двух рек. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-19
+  volume: "卷一"
+  leaf: 13
+  page: "14"
+  title_zh: "水纏元武格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-13-2.md
+  crop: crops/SLJ-A-13-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 二十八"
+  notes: "Нижняя половина листа. Один спорный знак в подписи. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-20
+  volume: "卷一"
+  leaf: 14
+  page: "15"
+  title_zh: "水纏元武格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-14-1.md
+  crop: crops/SLJ-A-14-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 二十九"
+  notes: "Верхняя половина листа. Знаки направления: 來 сверху, 去 слева. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-21
+  volume: "卷一"
+  leaf: 14
+  page: "15"
+  title_zh: "水纏元武格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-14-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 三十"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-22
+  volume: "卷一"
+  leaf: 15
+  page: "16"
+  title_zh: "水纏元武格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-15-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 三十一"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-23
+  volume: "卷一"
+  leaf: 15
+  page: "16"
+  title_zh: "順水界抱格"
+  title_read: sure
+  has_caption: true
+  caption_ref: captions/SLJ-A-15-2.md
+  crop: crops/SLJ-A-15-2.png
+  kind_hint: lake
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 三十二"
+  notes: "Нижняя половина листа. Метка 蕩 (открытая вода) между двумя кружками-островками. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-24
+  volume: "卷一"
+  leaf: 16
+  page: "17"
+  title_zh: "順水界抱格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-16-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 三十三"
+  notes: "Верхняя половина листа. Внутри — точка-穴 и кружок без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-25
+  volume: "卷一"
+  leaf: 16
+  page: "17"
+  title_zh: "順水曲鉤格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-16-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 三十四"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-26
+  volume: "卷一"
+  leaf: 17
+  page: "18"
+  title_zh: "曲水倒勾格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-17-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 三十五"
+  notes: "Верхняя половина листа. В скане именно 勾 (не 鉤). Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-27
+  volume: "卷一"
+  leaf: 17
+  page: "18"
+  title_zh: "斬氣迎朝格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-17-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷一 三十六"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J1-28
+  volume: "卷一"
+  leaf: 18
+  page: "19"
+  title_zh: "斬氣迎朝格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-18-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷一 三十七"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-1
+  volume: "卷二"
+  leaf: 18
+  page: "19"
+  title_zh: "遠朝撞秀格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-18-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 一"
+  notes: "Нижняя половина листа — начало 卷二 (шапка 水龍經第二卷 справа от названия). Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-2
+  volume: "卷二"
+  leaf: 19
+  page: "20"
+  title_zh: "遠朝撞秀格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-19-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 二"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-3
+  volume: "卷二"
+  leaf: 19
+  page: "20"
+  title_zh: "曲水斜飛格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-19-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 三"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-4
+  volume: "卷二"
+  leaf: 20
+  page: "21"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-20-1.png
+  kind_hint: lake
+  bbox: "0.50,0.535,0.99,0.99"
+  juan_marker: "卷二 五"
+  notes: "Нижняя половина листа. Верхняя половина — текст (страница 卷二 四, конец текста о 湖蕩 с колофоном 辛酉初秋 劉氏記). Внутри — кружки-островки и точка-穴 без текста."
+
+- id: SLJ-J2-5
+  volume: "卷二"
+  leaf: 21
+  page: "22"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-21-1.png
+  kind_hint: lake
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 六"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-6
+  volume: "卷二"
+  leaf: 21
+  page: "22"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-21-2.png
+  kind_hint: lake
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 七"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-7
+  volume: "卷二"
+  leaf: 22
+  page: "23"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-22-1.png
+  kind_hint: lake
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 八"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-8
+  volume: "卷二"
+  leaf: 22
+  page: "23"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-22-2.png
+  kind_hint: lake
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 九"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-9
+  volume: "卷二"
+  leaf: 23
+  page: "24"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-23-1.png
+  kind_hint: lake
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 十"
+  notes: "Верхняя половина листа. Рядом с названием два алиаса (колонки слева): [鴦?]踢毬勢 и 一名鴛鴦釣 — первые знаки колонок различимы плохо (鴛/鴦 неуверенно). Внутри — две точки-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-10
+  volume: "卷二"
+  leaf: 23
+  page: "24"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-23-2.png
+  kind_hint: lake
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 十一"
+  notes: "Нижняя половина листа. Алиас рядом с названием: 亦名踢毬勢. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-11
+  volume: "卷二"
+  leaf: 24
+  page: "25"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-24-1.png
+  kind_hint: lake
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 十二"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-12
+  volume: "卷二"
+  leaf: 24
+  page: "25"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-24-2.png
+  kind_hint: lake
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 十三"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-13
+  volume: "卷二"
+  leaf: 25
+  page: "26"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-25-1.png
+  kind_hint: lake
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 十四"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-14
+  volume: "卷二"
+  leaf: 25
+  page: "26"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-25-2.png
+  kind_hint: lake
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 十五"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-15
+  volume: "卷二"
+  leaf: 26
+  page: "27"
+  title_zh: "亦雙盤龍勢"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-26-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 十六"
+  notes: "Верхняя половина листа. Внутри — точка-穴 и кружок без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-16
+  volume: "卷二"
+  leaf: 26
+  page: "27"
+  title_zh: "湖蕩聚砂格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-26-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 十七"
+  notes: "Нижняя половина листа. Алиас рядом с названием: 雙盤龍勢 (пунктирная спираль — 双缠龙). Внутри — точка-穴 и кружок без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-17
+  volume: "卷二"
+  leaf: 27
+  page: "28"
+  title_zh: "界水外抱格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-27-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 十八"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-18
+  volume: "卷二"
+  leaf: 27
+  page: "28"
+  title_zh: "界水前抱格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-27-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 十九"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-19
+  volume: "卷二"
+  leaf: 28
+  page: "29"
+  title_zh: "一水橫欄格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-28-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 二十"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-20
+  volume: "卷二"
+  leaf: 28
+  page: "29"
+  title_zh: "一水橫欄格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-28-2.png
+  kind_hint: river
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 二十一"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-21
+  volume: "卷二"
+  leaf: 29
+  page: "30"
+  title_zh: "一水橫欄格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-29-1.png
+  kind_hint: river
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 二十二"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-22
+  volume: "卷二"
+  leaf: 29
+  page: "30"
+  title_zh: "流神聚水格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-29-2.png
+  kind_hint: lake
+  bbox: "0.50,0.535,0.99,0.99"
+  juan_marker: "卷二 二十三"
+  notes: "Нижняя половина листа. Внутри — точка-穴 и кружки-островки без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-23
+  volume: "卷二"
+  leaf: 30
+  page: "31"
+  title_zh: "流神聚水格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-30-1.png
+  kind_hint: lake
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 二十四"
+  notes: "Верхняя половина листа. Внутри — точка-穴 и кружки-островки без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-24
+  volume: "卷二"
+  leaf: 30
+  page: "31"
+  title_zh: "流神聚水格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-30-2.png
+  kind_hint: lake
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 二十五"
+  notes: "Нижняя половина листа. Внутри — точка-穴 и кружки без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-25
+  volume: "卷二"
+  leaf: 31
+  page: "32"
+  title_zh: "流神聚水格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-31-1.png
+  kind_hint: confluence
+  bbox: "0.50,0.09,0.99,0.52"
+  juan_marker: "卷二 二十六"
+  notes: "Верхняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
+
+- id: SLJ-J2-26
+  volume: "卷二"
+  leaf: 31
+  page: "32"
+  title_zh: "流神聚水格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-A-31-2.png
+  kind_hint: confluence
+  bbox: "0.50,0.565,0.99,0.99"
+  juan_marker: "卷二 二十七"
+  notes: "Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован."
