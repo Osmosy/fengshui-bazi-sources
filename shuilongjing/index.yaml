@@ -403,13 +403,13 @@
   page: '20'
   title_zh: 曲水斜飛格
   title_read: sure
-  has_caption: false
+  has_caption: true
+  caption_ref: captions/SLJ-2-03.md
   crop: crops/SLJ-2-03.png
   kind_hint: river
   bbox: 0.50,0.565,0.99,0.99
   juan_marker: 卷二 三
-  notes: 'Нижняя половина листа. Внутри — точка-穴 без текста. Слева пояснительный абзац, не транскрибирован. [first-pass id:
-    SLJ-J2-3] [crop renamed from crops/SLJ-A-19-2.png]'
+  notes: 'Нижняя половина листа 19. Петля-крюк вокруг 穴, выход наискось вниз-вправо. Пояснительный абзац (7 столбцов, слева от рисунка, вне первого кропа) транскрибирован независимо 29.11 (captions/SLJ-2-03.md): 斜曲不秀；反跳斜飛更不回頭顧家；去水似是而非；穴之僅可暫發不能悠久；水城固要圓抱 — форма невыгодная, вердикты по тексту. Полная вырезка: crops_full/SLJ-2-03_full.png. Шаблон T-003 (Астана, Ишим) [first-pass id: SLJ-C-0019-2] [crop renamed from crops/SLJ-C-0019-2.png]'
 - id: SLJ-2-04
   volume: 水龍經 卷二
   leaf: 20
