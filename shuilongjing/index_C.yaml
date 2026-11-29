@@ -1,0 +1,2153 @@
+# Указатель рисунков 水龍經, участок C: листья 66–109
+# Скан: /home/lenovo/books/source-library/mirror-archiveorg/shuilongjing-1624 (jp2 2144×3048; печатная стр. = leaf+1)
+# Лист 66 — текст 卷五 (總論/總訣, корешок 水龍經卷五); лист 67 — конец 卷五, колофон 化龍山人董遇元編述.
+# Диаграммы: с листа 0068 — 卷五 圖說 (4 блока на лист: 2 водных узора + звёздные схемы в каждом полулисте).
+# Лицензионное правило: транскрипция только с иероглифов скана; нечитаемое [?].
+
+- id: SLJ-C-0068-1
+  volume: "水龍經卷五"
+  leaf: 68
+  page: "69"
+  title_zh: "龍頷藏珠賢輔所生 上應華蓋[?]隨曲衡"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0068-1.png
+  kind_hint: river
+  bbox: "0.58,0.08,1.00,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: извилистое русло с 穴 в спирали (龍頷藏珠); рядом звезда 華蓋星 (9 лучей с кружками) и безымянная звёздная цепь-колесо с хвостом вниз (10 кружков, без подписи); 5-й иероглиф второй строки подписи нечитаем [?]"
+- id: SLJ-C-0068-2
+  volume: "水龍經卷五"
+  leaf: 68
+  page: "69"
+  title_zh: "河漢交度東西二藩 真穴莫下近侍官班"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0068-2.png
+  kind_hint: river
+  bbox: "0.08,0.08,0.50,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: крупный меандр с 穴 в спирали; подпись 河漢交度東西二藩 / 真穴莫下近侍官班; звёздная схема 河漢交度星 — две вертикальные цепи по ~6 кружков, крайние звёзды подписаны 右樞 и 左樞, остальные подписи мелким курсивом [?]"
+- id: SLJ-C-0068-3
+  volume: "水龍經卷五"
+  leaf: 68
+  page: "69"
+  title_zh: "天苑十六星在昴畢南 天子養獸之囿也"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0068-3.png
+  kind_hint: river
+  bbox: "0.53,0.56,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: прямоугольный водный контур со спиралью и 穴; звезда 天苑星 (ломаная цепь ~13 кружков); стихи: 天府墳[?]曜通天苑 / 穴點龍睛名揚翰苑 [?] (курсив); 獸/囿 в подписи курсивные"
+- id: SLJ-C-0068-4
+  volume: "水龍經卷五"
+  leaf: 68
+  page: "69"
+  title_zh: "將軍里"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0068-4.png
+  kind_hint: river
+  bbox: "0.08,0.57,0.50,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний левый блок: овальный водный контур со спиралью и 穴 в центре; подпись 將軍里 (по написанию 里); стихи: 虹飛飲海將軍氣揚 / 帷幔内穴成振邊疆; ниже звезда с ~11 лучами (без отдельной подписи, соотносится с 將軍)"
+- id: SLJ-C-0069-1
+  volume: "水龍經卷五"
+  leaf: 69
+  page: "70"
+  title_zh: "螬龍飲乳軨宿所處 穴点京堂傍為驃騎"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0069-1.png
+  kind_hint: river
+  bbox: "0.53,0.08,1.00,0.52"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: три вытянутые петли со спиралями и 穴; звезда 軫宿 — квадрат из 4 кружков с подписями 左轄 右轄 и 長沙子 внутри; первый иероглиф стиха с насекомым радикалом (螬), 軨 возможно = 軫宿 [?]"
+- id: SLJ-C-0069-2
+  volume: "水龍經卷五"
+  leaf: 69
+  page: "70"
+  title_zh: "錦屏掛鏡上輝天錢 穴藏中宿主嬪貴妻"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0069-2.png
+  kind_hint: river
+  bbox: "0.08,0.08,0.50,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: русло с двойной спиралью и 穴; звезда 天錢星 — кольцо из ~10 кружков; последний иероглиф второй строки курсивный [?]"
+- id: SLJ-C-0069-3
+  volume: "水龍經卷五"
+  leaf: 69
+  page: "70"
+  title_zh: "金鈎掛月天鈎入垣 斜穴居内可鈎顯官"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0069-3.png
+  kind_hint: river
+  bbox: "0.53,0.56,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: прямоугольный контур с внутренним крючком-спиралью и 穴; звезда 天鈎星 — зигзаг из ~10 кружков; 5-й иероглиф второй строки курсивный [?]"
+- id: SLJ-C-0069-4
+  volume: "水龍經卷五"
+  leaf: 69
+  page: "70"
+  title_zh: "織女星 漸臺星 輦道星"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0069-4.png
+  kind_hint: river
+  bbox: "0.08,0.57,0.50,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний левый блок: контур с внутренним крючком; три звёздные схемы: 漸臺星 (квадрат из 4 кружков), 輦道星 (цепь из 3 кружков), label 織女星 у правого края блока; стихи: 衢[?]缺印漸臺乘應 / 從中轂貴擁萬乘 (курсив, [?])"
+- id: SLJ-C-0070-1
+  volume: "水龍經卷五"
+  leaf: 70
+  page: "71"
+  title_zh: "天厨玉饍天皇内厨 鼎釜取穴珍羞腯肥"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0070-1.png
+  kind_hint: river
+  bbox: "0.53,0.08,1.00,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: прямоугольный контур с гребенчатыми каналами сверху, 穴 в спирали; звезда 天厨星 — арка из 9 кружков с крестом внутри; выше малый прямоугольник из 4 кружков без подписи; иероглифы 内/腯 курсивные [?]"
+- id: SLJ-C-0070-2
+  volume: "水龍經卷五"
+  leaf: 70
+  page: "71"
+  title_zh: "鼇浮蓮形天鼉暗焰 穴若蓮心著福之兆"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0070-2.png
+  kind_hint: river
+  bbox: "0.08,0.08,0.50,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: округлый контур с внутренними спиралями, 穴 в центре (蓮心); звезда 天鼉星 — арка из 4 кружков; последний иероглиф стиха 兆/光 курсивный [?]"
+- id: SLJ-C-0070-3
+  volume: "水龍經卷五"
+  leaf: 70
+  page: "71"
+  title_zh: "瓊屏玉架上應五車 牙籤夾穴翰史榮華"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0070-3.png
+  kind_hint: river
+  bbox: "0.53,0.56,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: две вертикальные протоки с гребнем внизу, 穴 в гребне; звезда 五車星 — группа кружков с мелкими подписями (五帝[?]柱[?]枉[?]) ; 1-й иероглиф стиха и 翰 курсивные [?]"
+- id: SLJ-C-0070-4
+  volume: "水龍經卷五"
+  leaf: 70
+  page: "71"
+  title_zh: "玉階五級翌宿所履 穴柔羽翰飛步天衢"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0070-4.png
+  kind_hint: river
+  bbox: "0.08,0.57,0.50,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний левый блок: S-образное русло с ходами и 穴; звезда 翌宿 (=翼宿?) — ломаная цепь из ~10 кружков; 翌 написано через 立, не 翼"
+- id: SLJ-C-0071-1
+  volume: "水龍經卷五"
+  leaf: 71
+  page: "72"
+  title_zh: "瓊筵結彩八魁聚灵 隱禪穴錦繡聯英"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0071-1.png
+  kind_hint: river
+  bbox: "0.53,0.08,1.00,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: контур с двумя баллоновидными петлями и спиралью с 穴; звезда 八魁星 — решётка из ~9 кружков; 2-й иероглиф второй строки (禪?) курсивный [?]"
+- id: SLJ-C-0071-2
+  volume: "水龍經卷五"
+  leaf: 71
+  page: "72"
+  title_zh: "金關瓊幃斗宿所藏 穴轉西窗金資萬箱"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0071-2.png
+  kind_hint: river
+  bbox: "0.08,0.08,0.50,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: контур с крючком-спиралью и 穴, сбоку малый карман; звезда 斗宿 — зигзаг из ~6 кружков; 幃/資 курсивные [?]"
+- id: SLJ-C-0071-3
+  volume: "水龍經卷五"
+  leaf: 71
+  page: "72"
+  title_zh: "玉堂文幕器府璘璘 福居穴内生歌滿庭"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0071-3.png
+  kind_hint: river
+  bbox: "0.53,0.56,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: горизонтальные каналы сверху, крючок-спираль с 穴, гребень снизу; звезда 器府星 — сетка из ~14 кружков; 8-й иероглиф первой строки (璘?) курсивный [?]"
+- id: SLJ-C-0071-4
+  volume: "水龍經卷五"
+  leaf: 71
+  page: "72"
+  title_zh: "虬龍蟄首女床星列 穴臥[?][?]肥道賢哲"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0071-4.png
+  kind_hint: river
+  bbox: "0.08,0.57,0.50,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний левый блок: сложные протоки с 穴 вверху и отдельным пузырьком внизу; звёзды: 女床星 (Y-образная фигура из 3 кружков) и 天紀星 (горизонтальная цепь ~8 кружков с крючком); 3–4-й иероглифы второй строки нечитаемы [?]"
+- id: SLJ-C-0072-1
+  volume: "水龍經卷五"
+  leaf: 72
+  page: "73"
+  title_zh: "方城秀衍上配天田 藝居中穴阡陌連綿"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0072-1.png
+  kind_hint: river
+  bbox: "0.53,0.08,1.00,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: угловые протоки с крючком-спиралью и 穴; звёзды: 天田星 (сетка 3×3 из 9 кружков), 九坎星 (ветвистая группа ~9 кружков); 1-й иероглиф второй строки (藝?) курсивный"
+- id: SLJ-C-0072-2
+  volume: "水龍經卷五"
+  leaf: 72
+  page: "73"
+  title_zh: "玉縷纏天上應文曲 穴居剪裁補衮之職"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0072-2.png
+  kind_hint: river
+  bbox: "0.08,0.08,0.50,0.58"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: S-образное русло с крупной спиралью и 穴; звёзды: 文昌 (П-образная фигура из 4 кружков), 三師星 (3 кружка), 上台 (2 кружка)"
+- id: SLJ-C-0072-3
+  volume: "水龍經卷五"
+  leaf: 72
+  page: "73"
+  title_zh: "金闕牙班車騎森張 玉案作穴列爵鵷行"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0072-3.png
+  kind_hint: river
+  bbox: "0.53,0.56,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: гребенчатые протоки с крючком-спиралью и 穴; большая безымянная звёздная фигура (овал из ~14 кружков) с мелкими подписями 從官[?] 柱門 角[?] 柱 衛[?]"
+- id: SLJ-C-0072-4
+  volume: "水龍經卷五"
+  leaf: 72
+  page: "73"
+  title_zh: "易橫九畹天廁曜明 穴点鴛員泉楊名"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0072-4.png
+  kind_hint: lake
+  bbox: "0.08,0.57,0.50,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний левый блок: округлый водоём с тремя точками-穴 в углу; звезда 天廁星 — кольцо из ~10 кружков; 1-й иероглиф (易?) и часть второй строки курсивные [?]"
+- id: SLJ-C-0073-1
+  volume: "水龍經卷五"
+  leaf: 73
+  page: "74"
+  title_zh: "陽河漪涭上應斗斛 穴鎮自冢宰之職"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0073-1.png
+  kind_hint: river
+  bbox: "0.53,0.08,1.00,0.52"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: крючок-спираль с 穴 внутри; звезда 斛星 (подпись внутри фигуры) — корзинообразная фигура из ~8 кружков; 4-й иероглиф первой строки (涭?) [?]"
+- id: SLJ-C-0073-2
+  volume: "水龍經卷五"
+  leaf: 73
+  page: "74"
+  title_zh: "陽隘縈紳印位疊疊 参差点穴簪纓九里"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0073-2.png
+  kind_hint: lake
+  bbox: "0.08,0.08,0.50,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: два гребенчатых водоёма с тремя 穴-точками в каждом; звезда 陽隘星 — треугольная решётка из ~10 кружков; 疊疊/簪 курсивные [?]"
+- id: SLJ-C-0073-3
+  volume: "水龍經卷五"
+  leaf: 73
+  page: "74"
+  title_zh: "驄騑驛尾左應旗星 葵繁其頭陌上揚名"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0073-3.png
+  kind_hint: river
+  bbox: "0.53,0.56,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: вложенные крючки с 穴 в верхней спирали; звезда 左旗星 — зигзаг из ~9 кружков; 3-й иероглиф первой строки (驛?) [?]"
+- id: SLJ-C-0073-4
+  volume: "水龍經卷五"
+  leaf: 73
+  page: "74"
+  title_zh: "神龜食蛤六甲奮光 穴居豐類[?]理陘阢"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0073-4.png
+  kind_hint: lake
+  bbox: "0.08,0.56,0.50,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний левый блок: лопастной водоём с 穴 в верхней шишке, рядом глосса 湖 на протоке; звезда 六甲星 (написание похоже на 六田星, в стихе 六甲) — шестиугольник из 6 кружков; 3-й иероглиф и конец второй строки [?]"
+- id: SLJ-C-0074-1
+  volume: "水龍經卷五"
+  leaf: 74
+  page: "75"
+  title_zh: "日月分精天庙顕星 葬陽御陰男女雙奕"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0074-1.png
+  kind_hint: river
+  bbox: "0.53,0.08,1.00,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: вложенные меандры с двумя прямоугольными водоёмами, 穴 в верхнем; звезда 天廟星 — M-образная фигура из ~10 кружков; 庙/顕 в упрощённых формах, последний иероглиф (奕?) [?]"
+- id: SLJ-C-0074-2
+  volume: "水龍經卷五"
+  leaf: 74
+  page: "75"
+  title_zh: "雙乩取奕左右軌法 穴齊端門名顕達"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0074-2.png
+  kind_hint: river
+  bbox: "0.08,0.08,0.50,0.58"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: крючковое русло с 穴 наверху; звёздная фигура 太微 — две вертикальные цепи с подписями 左執法星 и 右執法星, мелкие подписи звёзд вдоль цепей курсивные [?]"
+- id: SLJ-C-0074-3
+  volume: "水龍經卷五"
+  leaf: 74
+  page: "75"
+  title_zh: "春蚑養月蜿軆眠湖 神宮取穴名顕皇都"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0074-3.png
+  kind_hint: lake
+  bbox: "0.53,0.55,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: гребенчатый контур с 穴-спиралью, на протоке сверху глосса 湖; звезда 尾宿 — дуга из ~9 кружков с малой подписью 神宮; 5-й иероглиф первой строки [?]"
+- id: SLJ-C-0074-4
+  volume: "水龍經卷五"
+  leaf: 74
+  page: "75"
+  title_zh: "金盤出匣牛宿所臨 茅香点穴締[?]華英"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0074-4.png
+  kind_hint: river
+  bbox: "0.08,0.57,0.50,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний левый блок: округлый контур с крючком-спиралью и 穴 в центре; звезда 牛宿 — Y-образная группа из ~6 кружков; 6-й иероглиф второй строки [?]"
+- id: SLJ-C-0075-1
+  volume: "水龍經卷五"
+  leaf: 75
+  page: "76"
+  title_zh: "金倉玉粒天囷顕赫 塞其中廪錫祿萬石"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0075-1.png
+  kind_hint: river
+  bbox: "0.53,0.08,1.00,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: крючковое русло с 穴, глосса 湖 наверху на протоке; звезда 天囷星 — S-образная цепь из ~10 кружков; 1-й иероглиф второй строки (塞?) [?]"
+- id: SLJ-C-0075-2
+  volume: "水龍經卷五"
+  leaf: 75
+  page: "76"
+  title_zh: "玉女舖床天床森炤 駙馬儐賓穴居閨粤"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0075-2.png
+  kind_hint: river
+  bbox: "0.08,0.08,0.50,0.54"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: гребенчатые протоки с центральным крючком; звезда 天桴星 (написание похоже на 天來星) — две вертикальные цепи по 3 кружка; последний иероглиф второй строки (粤?) [?]"
+- id: SLJ-C-0075-3
+  volume: "水龍經卷五"
+  leaf: 75
+  page: "76"
+  title_zh: "繡締銀鈎天溷外屏 相禪取穴御苑芳英"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0075-3.png
+  kind_hint: lake
+  bbox: "0.53,0.56,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: крупный лопастной водоём с 穴-спиралью в центре; звёзды: 外屏星 (горизонтальная цепь ~9 кружков), 天溷星 (кольцо ~8 кружков); 溷/涸 в стихе курсивные"
+- id: SLJ-C-0075-4
+  volume: "水龍經卷五"
+  leaf: 75
+  page: "76"
+  title_zh: "年沙落雁穴点羽林 壁壘桓桓武柄[?]霄"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0075-4.png
+  kind_hint: islands
+  bbox: "0.08,0.55,0.50,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний левый блок: водоём с множеством мелких островков-точек и 穴; звёздное поле 壁壘陣星 (рассыпанные пары кружков) с подписями 羽林軍星, 天綱星, 螺貝星[?], 北落門[?]; 7-й иероглиф второй строки [?]"
+- id: SLJ-C-0076-1
+  volume: "水龍經卷五"
+  leaf: 76
+  page: "77"
+  title_zh: "金蓮倒露上應花心 上臨積翠總馭千軍"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0076-1.png
+  kind_hint: river
+  bbox: "0.53,0.08,1.00,0.52"
+  juan_marker: "水龍經卷五"
+  notes: "верхний правый блок: вложенные крюки с 穴 в центре; звезда 積卒星 — сдвоенные треугольники ~10 кружков"
+- id: SLJ-C-0076-2
+  volume: "水龍經卷五"
+  leaf: 76
+  page: "77"
+  title_zh: "珠胎瀉月上應天淵 穴壅内地食祿瑣院"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0076-2.png
+  kind_hint: river
+  bbox: "0.08,0.08,0.50,0.56"
+  juan_marker: "水龍經卷五"
+  notes: "верхний левый блок: крестообразные протоки с крючком-спиралью и 穴; звезда 天淵星 — ромб из ~8 кружков; 8-й иероглиф второй строки (瑣?) [?]"
+- id: SLJ-C-0076-3
+  volume: "水龍經卷五"
+  leaf: 76
+  page: "77"
+  title_zh: "玉衡掛斗天倉顕文 柱史儲卿奕倚雲屏"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0076-3.png
+  kind_hint: river
+  bbox: "0.53,0.56,1.00,1.00"
+  juan_marker: "水龍經卷五"
+  notes: "нижний правый блок: крестовидные петли с перемычками; звезда 天倉星 — ломаная цепь из 7 кружков; 8-й иероглиф первой строки (文/艾) [?]"
+- id: SLJ-C-0076-4
+  volume: "水龍經卷五"
+  leaf: 76
+  page: "77"
+  title_zh: "天樞地軸成名千里 穴居其中奎宿所履"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0076-4.png
+  kind_hint: river
+  bbox: "0.08,0.56,0.50,1.00"
+  juan_marker: "水龍經卷五終"
+  notes: "нижний левый блок: контур с крючком-спиралью и 穴, на правом краю два пузырька-глоссы 天樞 и 地軸; звезда 奎星 — овал из ~16 кружков; у левого поля вертикальная надпись 水龍經卷五終 — конец 卷五"
+- id: SLJ-C-0079-1
+  volume: "續水龍經卷一"
+  leaf: 79
+  page: "80"
+  title_zh: "六建格"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0079-1.png
+  kind_hint: confluence
+  bbox: "0.55,0.50,1.00,0.73"
+  juan_marker: "續水龍經卷一"
+  notes: "первая диаграмма 續水龍經: центральная водоём-гнездо с глоссой 出神童状元宰相地, вокруг шесть рукавов-«строек» с подписями 財建 金建[?] 天建 地建 馬建 祿建; выше на полулисте текст 卷一總論 (не индексируется)"
+- id: SLJ-C-0079-2
+  volume: "續水龍經卷一"
+  leaf: 79
+  page: "80"
+  title_zh: "富貴之地"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0079-2.png
+  kind_hint: river
+  bbox: "0.08,0.52,0.45,0.73"
+  juan_marker: "續水龍經卷一"
+  notes: "подкова-излучина с трём 穴-точками, глосса внутри 富貴之地"
+- id: SLJ-C-0079-3
+  volume: "續水龍經卷一"
+  leaf: 79
+  page: "80"
+  title_zh: "此格無枝流静 水纏富貴不久"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0079-3.png
+  kind_hint: river
+  bbox: "0.08,0.72,0.45,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "двойная подкова без ответвлений; стих внутри: 此格無枝流静 / 水纏富貴不久; 静 курсивная форма 靜"
+- id: SLJ-C-0079-4
+  volume: "續水龍經卷一"
+  leaf: 79
+  page: "80"
+  title_zh: "迎神水格"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0079-4.png
+  kind_hint: confluence
+  bbox: "0.55,0.72,1.00,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "клешневидная схема встречных вод, глосса 出神童状元地"
+- id: SLJ-C-0080-1
+  volume: "續水龍經卷一"
+  leaf: 80
+  page: "81"
+  title_zh: "弓局格 弓局成象子孫皆武"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0080-1.png
+  kind_hint: river
+  bbox: "0.55,0.12,1.00,0.31"
+  juan_marker: "續水龍經卷一"
+  notes: "глосса-схема: Петля-«лук» без 穴; 6-й иероглиф стиха (環/孫?) курсивный [?]"
+- id: SLJ-C-0080-2
+  volume: "續水龍經卷一"
+  leaf: 80
+  page: "81"
+  title_zh: "入懷格 冒入懷富貴多才"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0080-2.png
+  kind_hint: bay
+  bbox: "0.55,0.32,1.00,0.50"
+  juan_marker: "續水龍經卷一"
+  notes: "излучина, «входящая в пазуху», глосса 外抱 у воды"
+- id: SLJ-C-0080-3
+  volume: "續水龍經卷一"
+  leaf: 80
+  page: "81"
+  title_zh: "托杜華蓋格 化杜華蓋文武全才"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0080-3.png
+  kind_hint: river
+  bbox: "0.10,0.12,0.54,0.31"
+  juan_marker: "續水龍經卷一"
+  notes: "двойная спираль-«навес» 華蓋; 2-й иероглиф (杜/柱/社) курсивный [?]"
+- id: SLJ-C-0080-4
+  volume: "續水龍經卷一"
+  leaf: 80
+  page: "81"
+  title_zh: "刮刀取齊格 穴中取奇前貧後富"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0080-4.png
+  kind_hint: river
+  bbox: "0.10,0.32,0.54,0.50"
+  juan_marker: "續水龍經卷一"
+  notes: "гребенчатый контур; глосса у левого поля: 穴中取奇[?]前貧後富; первые два иероглифа названия (刮刀?) [?]"
+- id: SLJ-C-0080-5
+  volume: "續水龍經卷一"
+  leaf: 80
+  page: "81"
+  title_zh: "雌雄交姤格 雌雄感[秀]七步文章"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0080-5.png
+  kind_hint: confluence
+  bbox: "0.55,0.54,1.00,0.74"
+  juan_marker: "續水龍經卷一"
+  notes: "две переплетающиеся струи (雌雄); 4-й иероглиф стиха (秀/召?) [?]"
+- id: SLJ-C-0080-6
+  volume: "續水龍經卷一"
+  leaf: 80
+  page: "81"
+  title_zh: "果局格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0080-6.png
+  kind_hint: river
+  bbox: "0.55,0.77,1.00,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "спиральный контур с завитками; без стиха"
+- id: SLJ-C-0080-7
+  volume: "續水龍經卷一"
+  leaf: 80
+  page: "81"
+  title_zh: "懷頭華蓋格 前到懷頭早列賢流"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0080-7.png
+  kind_hint: river
+  bbox: "0.10,0.54,0.54,0.74"
+  juan_marker: "續水龍經卷一"
+  notes: "«навес» с пазухой; 6-й иероглиф стиха (賢/宸?) [?]"
+- id: SLJ-C-0080-8
+  volume: "續水龍經卷一"
+  leaf: 80
+  page: "81"
+  title_zh: "藏秀格 天水聚洲五子登科"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0080-8.png
+  kind_hint: islands
+  bbox: "0.10,0.77,0.54,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "U-образный контур с крючком; «пять сыновей» — пять внутренних завитков"
+- id: SLJ-C-0081-1
+  volume: "續水龍經卷一"
+  leaf: 81
+  page: "82"
+  title_zh: "缺誥格 前列誥永父母受蔭"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0081-1.png
+  kind_hint: river
+  bbox: "0.55,0.11,1.00,0.30"
+  juan_marker: "續水龍經卷一"
+  notes: "гребенчатая излучина; 1-й иероглиф названия (缺?) и 4–5-й стиха (永父/永久?) курсивные [?]"
+- id: SLJ-C-0081-2
+  volume: "續水龍經卷一"
+  leaf: 81
+  page: "82"
+  title_zh: "穿珠垂乳格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0081-2.png
+  kind_hint: river
+  bbox: "0.55,0.33,1.00,0.55"
+  juan_marker: "續水龍經卷一"
+  notes: "раздвоенный «рог» с узлами-«бусинами»; без стиха"
+- id: SLJ-C-0081-3
+  volume: "續水龍經卷一"
+  leaf: 81
+  page: "82"
+  title_zh: "催官格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0081-3.png
+  kind_hint: river
+  bbox: "0.55,0.55,1.00,0.72"
+  juan_marker: "續水龍經卷一"
+  notes: "прямоугольный коленообразный ход; без стиха"
+- id: SLJ-C-0081-4
+  volume: "續水龍經卷一"
+  leaf: 81
+  page: "82"
+  title_zh: "踢毬格 坐後有水先貧後富 若旱埠内踢毬式"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0081-4.png
+  kind_hint: river
+  bbox: "0.55,0.74,1.00,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "две вертикальные протоки с округлой「шаром」между ними; 2–3-й иероглифы второй строки (旱埠?) [?]"
+- id: SLJ-C-0081-5
+  volume: "續水龍經卷一"
+  leaf: 81
+  page: "82"
+  title_zh: "四危戲珠格"
+  title_read: unsure
+  has_caption: false
+  crop: crops/SLJ-C-0081-5.png
+  kind_hint: other
+  bbox: "0.10,0.11,0.54,0.30"
+  juan_marker: "續水龍經卷一"
+  notes: "разбрызганные протоки вокруг круглой 穴-«жемчужины»; 2-й иероглиф (危/鬼?) [?]"
+- id: SLJ-C-0081-6
+  volume: "續水龍經卷一"
+  leaf: 81
+  page: "82"
+  title_zh: "交劍格 勢如交劍生出元戎"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0081-6.png
+  kind_hint: confluence
+  bbox: "0.10,0.32,0.54,0.55"
+  juan_marker: "續水龍經卷一"
+  notes: "двойная подкова-«мечи»; глосса 出元戎 внутри; 2-й иероглиф стиха (如/尤?) [?]"
+- id: SLJ-C-0081-7
+  volume: "續水龍經卷一"
+  leaf: 81
+  page: "82"
+  title_zh: "仙掌撫琴格 仙掌撫琴貴甲聲明"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0081-7.png
+  kind_hint: river
+  bbox: "0.10,0.55,0.54,0.74"
+  juan_marker: "續水龍經卷一"
+  notes: "пальцеобразные ходы; конец стиха (聲明?) курсивный [?]"
+- id: SLJ-C-0081-8
+  volume: "續水龍經卷一"
+  leaf: 81
+  page: "82"
+  title_zh: "左右仙宮格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0081-8.png
+  kind_hint: other
+  bbox: "0.10,0.76,0.54,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "два «рога» с глоссами 左 и 右; без стиха"
+- id: SLJ-C-0082-1
+  volume: "續水龍經卷一"
+  leaf: 82
+  page: "83"
+  title_zh: "飛鳳格 飛鳳含珠子孫高貴"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0082-1.png
+  kind_hint: other
+  bbox: "0.55,0.11,1.00,0.32"
+  juan_marker: "續水龍經卷一"
+  notes: "крыло-«фениксово» крыло с «жемчужиной»; 4-й иероглиф стиха (珠/球) [?]"
+- id: SLJ-C-0082-2
+  volume: "續水龍經卷一"
+  leaf: 82
+  page: "83"
+  title_zh: "開弓格 面列開弓武將成功"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0082-2.png
+  kind_hint: bay
+  bbox: "0.55,0.34,1.00,0.53"
+  juan_marker: "續水龍經卷一"
+  notes: "разомкнутый «лук» с центральной шпорой"
+- id: SLJ-C-0082-3
+  volume: "續水龍經卷一"
+  leaf: 82
+  page: "83"
+  title_zh: "盤蛇格 曲之盤蛇五馬奪華"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0082-3.png
+  kind_hint: river
+  bbox: "0.57,0.55,1.00,0.74"
+  juan_marker: "續水龍經卷一"
+  notes: "двойная спираль-«змея»; 2-й (之?) и 7-й (奪/榮?) иероглифы стиха [?]"
+- id: SLJ-C-0082-4
+  volume: "續水龍經卷一"
+  leaf: 82
+  page: "83"
+  title_zh: "蝦局格 蝦局長鬚世出魁元"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0082-4.png
+  kind_hint: river
+  bbox: "0.55,0.76,1.00,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "«ус креветки» с отростками; 4-й иероглиф (鬚/鬢) [?]"
+- id: SLJ-C-0082-5
+  volume: "續水龍經卷一"
+  leaf: 82
+  page: "83"
+  title_zh: "垂蓮格 倒繫垂蓮南兩重熏"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0082-5.png
+  kind_hint: river
+  bbox: "0.10,0.11,0.54,0.31"
+  juan_marker: "續水龍經卷一"
+  notes: "гребень «поникшего лотоса» на излучине; конец стиха (南兩重熏?) нечитаем [?]"
+- id: SLJ-C-0082-6
+  volume: "續水龍經卷一"
+  leaf: 82
+  page: "83"
+  title_zh: "仰蓮格 倒日仰蓮鞠苑朝天"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0082-6.png
+  kind_hint: other
+  bbox: "0.10,0.34,0.54,0.53"
+  juan_marker: "續水龍經卷一"
+  notes: "пальцевидный «раскрытый лотос»; 2-й иероглиф (日?) и 5-й (鞠/菊?) [?]"
+- id: SLJ-C-0082-7
+  volume: "續水龍經卷一"
+  leaf: 82
+  page: "83"
+  title_zh: "排衙格 前列排衙 千呼右擁"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0082-7.png
+  kind_hint: river
+  bbox: "0.10,0.55,0.54,0.74"
+  juan_marker: "續水龍經卷一"
+  notes: "«процессия» из вертикальных пальцев; глосса 千呼右[萬?]擁 [?]"
+- id: SLJ-C-0082-8
+  volume: "續水龍經卷一"
+  leaf: 82
+  page: "83"
+  title_zh: "太極格 太極成象先師佐王"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0082-8.png
+  kind_hint: river
+  bbox: "0.10,0.76,0.54,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "спираль S-формы «тайцзи»; 5-й иероглиф (先/光?) [?]"
+- id: SLJ-C-0083-1
+  volume: "續水龍經卷一"
+  leaf: 83
+  page: "84"
+  title_zh: "美女獻羞格 美女獻羞富貴溫盈"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0083-1.png
+  kind_hint: river
+  bbox: "0.55,0.11,1.00,0.32"
+  juan_marker: "續水龍經卷一"
+  notes: "извилистая «фигура танцовщицы»; 2 последних иероглифа стиха (溫盈/滛盈?) [?]"
+- id: SLJ-C-0083-2
+  volume: "續水龍經卷一"
+  leaf: 83
+  page: "84"
+  title_zh: "蜈蚣鉗格 蜈蚣咬水爪牙發 蚣作貴官我無差"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0083-2.png
+  kind_hint: river
+  bbox: "0.55,0.36,1.00,0.56"
+  juan_marker: "續水龍經卷一"
+  notes: "гребень «сороконожки»; средний столбец стиха читается плохо [?]"
+- id: SLJ-C-0083-3
+  volume: "續水龍經卷一"
+  leaf: 83
+  page: "84"
+  title_zh: "雙龍戲感格"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0083-3.png
+  kind_hint: confluence
+  bbox: "0.55,0.55,1.00,0.74"
+  juan_marker: "續水龍經卷一"
+  notes: "две волнообразные струи; стих курсивом плохо читается: 双危戲感代[?]為霞[?]; 4-й иероглиф названия (感?) [?]"
+- id: SLJ-C-0083-4
+  volume: "續水龍經卷一"
+  leaf: 83
+  page: "84"
+  title_zh: "樸花格 花扦樸處雄才蓋世"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0083-4.png
+  kind_hint: other
+  bbox: "0.55,0.77,1.00,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "разветвлённый «цветок» из пальцев; 3-й иероглиф стиха (處/慶?) [?]"
+- id: SLJ-C-0083-5
+  volume: "續水龍經卷一"
+  leaf: 83
+  page: "84"
+  title_zh: "伏薩金魚格 伏薩金魚子孫尚書"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0083-5.png
+  kind_hint: river
+  bbox: "0.10,0.11,0.54,0.33"
+  juan_marker: "續水龍經卷一"
+  notes: "спираль с петлёй-«рыбой»; 2-й иероглиф (薩/藪/藤?) [?]"
+- id: SLJ-C-0083-6
+  volume: "續水龍經卷一"
+  leaf: 83
+  page: "84"
+  title_zh: "叉股格 叉股成形女多佐[?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0083-6.png
+  kind_hint: river
+  bbox: "0.10,0.36,0.54,0.56"
+  juan_marker: "續水龍經卷一"
+  notes: "вильчатая протока; последний иероглиф стиха нечитаем [?]"
+- id: SLJ-C-0083-7
+  volume: "續水龍經卷一"
+  leaf: 83
+  page: "84"
+  title_zh: "流帶格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0083-7.png
+  kind_hint: river
+  bbox: "0.10,0.55,0.54,0.74"
+  juan_marker: "續水龍經卷一"
+  notes: "лента-«кнут» на прямом ходе; без стиха"
+- id: SLJ-C-0083-8
+  volume: "續水龍經卷一"
+  leaf: 83
+  page: "84"
+  title_zh: "風吹羅帶格 風吹羅帶龍真穴[?] 小澤朝為官千代"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0083-8.png
+  kind_hint: river
+  bbox: "0.10,0.76,0.54,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "разветвление с петлёй-«лентой»; 7–8-й иероглифы первой строки [?]"
+- id: SLJ-C-0084-1
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "金勾格 勢若金勾萬倉俱收"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0084-1.png
+  kind_hint: river
+  bbox: "0.55,0.11,1.00,0.27"
+  juan_marker: "續水龍經卷一"
+  notes: "крюк-полукруг"
+- id: SLJ-C-0084-2
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "沒勾格 雙勾得令子孫得力"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0084-2.png
+  kind_hint: river
+  bbox: "0.55,0.32,1.00,0.50"
+  juan_marker: "續水龍經卷一"
+  notes: "двойной крюк; 孫/得 курсивные [?]"
+- id: SLJ-C-0084-3
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "鞋城格 鞋城背後磚石覓穩"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0084-3.png
+  kind_hint: bay
+  bbox: "0.55,0.55,1.00,0.72"
+  juan_marker: "續水龍經卷一"
+  notes: "подкова-«обувь»; 3–4-й иероглифы стиха (磚石/轉力?) [?]"
+- id: SLJ-C-0084-4
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "日字格 日字城形[私]樂名卿"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0084-4.png
+  kind_hint: other
+  bbox: "0.55,0.76,1.00,0.95"
+  juan_marker: "續水龍經卷一"
+  notes: "контур-иероглиф 日; 5-й иероглиф стиха (私?) [?]"
+- id: SLJ-C-0084-5
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "進局抱懷格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0084-5.png
+  kind_hint: bay
+  bbox: "0.10,0.11,0.54,0.26"
+  juan_marker: "續水龍經卷一"
+  notes: "волнистый ход без стиха"
+- id: SLJ-C-0084-6
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "草尾垂露格 草尾吉[薦]蛇崖屋"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0084-6.png
+  kind_hint: river
+  bbox: "0.10,0.19,0.54,0.32"
+  juan_marker: "續水龍經卷一"
+  notes: "волна-«хвост травы»; обе надписи повёрнуты на 90°, вторая (草尾吉薦蛇崖屋?) читается плохо [?]"
+- id: SLJ-C-0084-7
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "飛揚舞旗格"
+  title_read: unsure
+  has_caption: false
+  crop: crops/SLJ-C-0084-7.png
+  kind_hint: other
+  bbox: "0.10,0.35,0.54,0.52"
+  juan_marker: "續水龍經卷一"
+  notes: "крюк-флажок; 2-й иероглиф названия (揚/播?) [?]"
+- id: SLJ-C-0084-8
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "縑羅殿試格 倒掛瓊簾氣[?]河邊迎水 流注笙歌滿廷"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0084-8.png
+  kind_hint: river
+  bbox: "0.10,0.56,0.54,0.76"
+  juan_marker: "續水龍經卷一"
+  notes: "гребень-«занавес»; 1-й иероглиф названия (縑/揵?) и 5-й стиха (隱?) [?]"
+- id: SLJ-C-0084-9
+  volume: "續水龍經卷一"
+  leaf: 84
+  page: "85"
+  title_zh: "順風船格 桅檣出水當面點[?] 泊在湖邊[?][?]朝陽"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0084-9.png
+  kind_hint: river
+  bbox: "0.10,0.80,0.54,1.00"
+  juan_marker: "續水龍經卷一"
+  notes: "ложка-«корабль» с мачтой; середина обеих строк стиха нечитаема [?]"
+- id: SLJ-C-0085-1
+  volume: "續水龍經卷一"
+  leaf: 85
+  page: "86"
+  title_zh: "湾弓一抱格 湾弓一抱富貴二世"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0085-1.png
+  kind_hint: bay
+  bbox: "0.55,0.12,1.00,0.31"
+  juan_marker: "續水龍經卷一"
+  notes: "крюк-«залив»; 湾 в упрощённой форме; 4-й иероглиф названия (抱/袍?) [?]"
+- id: SLJ-C-0085-2
+  volume: "續水龍經卷一"
+  leaf: 85
+  page: "86"
+  title_zh: "回龍顧祖格 亦名朝元格"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0085-2.png
+  kind_hint: river
+  bbox: "0.44,0.28,1.00,0.74"
+  juan_marker: "續水龍經卷一"
+  notes: "S-образный «возвращающийся дракон»; стих у левого края: 回龍顧祖内水若囚[?]聚島 公卿[?]久[?][?]去 (курсив, [?])"
+- id: SLJ-C-0085-3
+  volume: "續水龍經卷一"
+  leaf: 85
+  page: "86"
+  title_zh: "盤龍格 盤龍乳[?]眉深靨 位至三公富貴祿[?]義"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0085-3.png
+  kind_hint: river
+  bbox: "0.55,0.56,1.00,0.78"
+  juan_marker: "續水龍經卷一"
+  notes: "спираль-«свернувшийся дракон»; часть иероглифов стиха курсивные [?]"
+- id: SLJ-C-0085-4
+  volume: "續水龍經卷一"
+  leaf: 85
+  page: "86"
+  title_zh: "虹食彩霞格 虹食彩霞出世[郵]衛"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0085-4.png
+  kind_hint: river
+  bbox: "0.55,0.78,1.00,0.97"
+  juan_marker: "續水龍經卷一"
+  notes: "зубчатая «радуга»; 7–8-й иероглифы стиха (郵衛/郊衢?) [?]"
+- id: SLJ-C-0085-5
+  volume: "續水龍經卷一"
+  leaf: 85
+  page: "86"
+  title_zh: "聚堂旺局格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0085-5.png
+  kind_hint: confluence
+  bbox: "0.10,0.11,0.54,0.31"
+  juan_marker: "續水龍經卷一"
+  notes: "сходящиеся в узел протоки; без стиха"
+- id: SLJ-C-0085-6
+  volume: "續水龍經卷一"
+  leaf: 85
+  page: "86"
+  title_zh: "中軍垂乳格 中軍黃[兔]世出[騎耳]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0085-6.png
+  kind_hint: river
+  bbox: "0.10,0.33,0.54,0.51"
+  juan_marker: "續水龍經卷一"
+  notes: "S-ход с «выменем»; стих курсивом плохо читается [?]"
+- id: SLJ-C-0085-7
+  volume: "續水龍經卷一"
+  leaf: 85
+  page: "86"
+  title_zh: "擎傘格 擎傘形健全 出武健"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0085-7.png
+  kind_hint: other
+  bbox: "0.10,0.56,0.54,0.75"
+  juan_marker: "續水龍經卷一"
+  notes: "T-образный «зонт»; вторая строка 出武健 — глосса слева"
+- id: SLJ-C-0085-8
+  volume: "續水龍經卷一"
+  leaf: 85
+  page: "86"
+  title_zh: "插花格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0085-8.png
+  kind_hint: river
+  bbox: "0.10,0.77,0.54,0.95"
+  juan_marker: "續水龍經卷一"
+  notes: "развилка-«цветок»; без стиха; на полях этой страницы наборская пометка издателя: 卷一原書缺第 18 面 (в оригинале отсутствует 18-я страница 卷一)"
+- id: SLJ-C-0086-1
+  volume: "續水龍經卷一"
+  leaf: 86
+  page: "87"
+  title_zh: "土宿聚格 土宿聚堂世到朝綱"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0086-1.png
+  kind_hint: river
+  bbox: "0.55,0.11,1.00,0.31"
+  juan_marker: "續水龍經卷之壹終"
+  notes: "последняя страница 卷一 續水龍經 (у левого поля внизу вертикально 續水龍經卷之壹終); ниже — текст о 金城/水城/土城 (не диаграмма, не индексируется); 5-й иероглиф стиха (到/列?) [?]"
+- id: SLJ-C-0086-2
+  volume: "續水龍經卷一"
+  leaf: 86
+  page: "87"
+  title_zh: "垂部格"
+  title_read: unsure
+  has_caption: false
+  crop: crops/SLJ-C-0086-2.png
+  kind_hint: river
+  bbox: "0.55,0.34,1.00,0.52"
+  juan_marker: "續水龍經卷之壹終"
+  notes: "веер вертикальных пальцев; 2-й иероглиф названия (部/節?) [?]"
+- id: SLJ-C-0086-3
+  volume: "續水龍經卷一"
+  leaf: 86
+  page: "87"
+  title_zh: "舍藍靈芝格 生藍靈芝世之官妃"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0086-3.png
+  kind_hint: other
+  bbox: "0.10,0.11,0.54,0.31"
+  juan_marker: "續水龍經卷之壹終"
+  notes: "ветвистая «линия тела»; 1-й иероглиф (舍/含?) [?]"
+- id: SLJ-C-0086-4
+  volume: "續水龍經卷一"
+  leaf: 86
+  page: "87"
+  title_zh: "稽官格"
+  title_read: sure
+  has_caption: false
+  crop: crops/SLJ-C-0086-4.png
+  kind_hint: river
+  bbox: "0.10,0.34,0.54,0.52"
+  juan_marker: "續水龍經卷之壹終"
+  notes: "гребень без стиха"
+- id: SLJ-C-0086-5
+  volume: "續水龍經卷一"
+  leaf: 86
+  page: "87"
+  title_zh: "朝元格 左右朝元長[季]明(眀)天"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0086-5.png
+  kind_hint: confluence
+  bbox: "0.55,0.58,1.00,0.95"
+  juan_marker: "續水龍經卷之壹終"
+  notes: "двойной крюк у схода; 6-й иероглиф стиха (季/侍?) [?]; 眀 — вариант 明"
+- id: SLJ-C-0088-1
+  volume: "續水龍經卷二"
+  leaf: 88
+  page: "89"
+  title_zh: "飛彪搶水格 飛彪搶水透耀九霄男登科第女結皇親"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0088-1.png
+  kind_hint: river
+  bbox: "0.55,0.10,1.00,0.50"
+  juan_marker: "續水龍經卷二"
+  notes: "первая диаграмма 卷二: округлый водоём с крюками, 空穴 у центра с глоссой 坎子[?]；стих курсивом；彪/搶 [?]"
+- id: SLJ-C-0088-2
+  volume: "續水龍經卷二"
+  leaf: 88
+  page: "89"
+  title_zh: "靈芝異穴格 成言孚艮物 希孚異說言 爭克戰乎乾 蒂孚坎中間 育穴人希見 兄弟聯名 榜上標子孫朝世系顯"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0088-2.png
+  kind_hint: lake
+  bbox: "0.52,0.50,1.00,0.98"
+  juan_marker: "續水龍經卷二"
+  notes: "заголовок и стих над диаграммой (стих курсивный, читается плохо); круглый водоём с двумя 穴-точками и мелкими глоссами у них [?]"
+- id: SLJ-C-0088-3
+  volume: "續水龍經卷二"
+  leaf: 88
+  page: "89"
+  title_zh: "双彪進氣格 双彪進氣 富貴綿[?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0088-3.png
+  kind_hint: confluence
+  bbox: "0.08,0.10,0.50,0.52"
+  juan_marker: "續水龍經卷二"
+  notes: "двойная С-образная «тигрица» с 穴 и глоссой 兌 внутри; 双 в упрощённой форме; последний иероглиф стиха (綿[?]) [?]"
+- id: SLJ-C-0088-4
+  volume: "續水龍經卷二"
+  leaf: 88
+  page: "89"
+  title_zh: "双僵格 旺方流通養生[?] 氣收 巽水双朝人富貴[?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0088-4.png
+  kind_hint: confluence
+  bbox: "0.08,0.54,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "двойной замкнутый контур с тремя 穴-точками; 2-й иероглиф названия (僵?) и конец стиха [?]"
+- id: SLJ-C-0089-1
+  volume: "續水龍經卷二"
+  leaf: 89
+  page: "90"
+  title_zh: "蜂腰渡峽格 蜂腰渡峽地勢瑞平結局精微入地清秀"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0089-1.png
+  kind_hint: river
+  bbox: "0.55,0.10,1.00,0.52"
+  juan_marker: "續水龍經卷二"
+  notes: "округлый контур с крюками и 穴; стих курсивом (瑞平?) [?]"
+- id: SLJ-C-0089-2
+  volume: "續水龍經卷二"
+  leaf: 89
+  page: "90"
+  title_zh: "坎格全下"
+  title_read: unsure
+  has_caption: false
+  crop: crops/SLJ-C-0089-2.png
+  kind_hint: other
+  bbox: "0.55,0.53,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "высокий прямоугольный контур с зигзагами и двумя 穴; название скорее пояснение (坎格全下?) [?]"
+- id: SLJ-C-0089-3
+  volume: "續水龍經卷二"
+  leaf: 89
+  page: "90"
+  title_zh: "秋蟬雲漢格 秋蟬出雲漢 圍圍然水明 吉水弄吉砂 水得貴兒孫"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0089-3.png
+  kind_hint: lake
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "круглый водоём с 穴 в центре; стих курсивом (圍圍?) [?]"
+- id: SLJ-C-0089-4
+  volume: "續水龍經卷二"
+  leaf: 89
+  page: "90"
+  title_zh: "蜈蚣唆水格 蜈蚣吸水布鉗[?] 口[?]蜈蚣作紫官成[?] 自[?]显"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0089-4.png
+  kind_hint: river
+  bbox: "0.08,0.51,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "округлый контур с крючком и 穴; большая часть стиха курсивом, читается плохо [?]"
+- id: SLJ-C-0090-1
+  volume: "續水龍經卷二"
+  leaf: 90
+  page: "91"
+  title_zh: "魁星踢斗格 魁星踢斗上位 文昌[巽]流聚氣"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0090-1.png
+  kind_hint: confluence
+  bbox: "0.55,0.10,1.00,0.52"
+  juan_marker: "續水龍經卷二"
+  notes: "прямоугольный контур с «Большой Медведицей»-крюком; глосса 紫微 у внутреннего узла; 4-й иероглиф второй строки (巽/拱?) [?]"
+- id: SLJ-C-0090-2
+  volume: "續水龍經卷二"
+  leaf: 90
+  page: "91"
+  title_zh: "天孫格 天孫結庇後托 重[?]葉雄枝築 官爵如封"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0090-2.png
+  kind_hint: lake
+  bbox: "0.55,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "гребень «пальцев» с 穴; стих курсивом, часть иероглифов [?]"
+- id: SLJ-C-0090-3
+  volume: "續水龍經卷二"
+  leaf: 90
+  page: "91"
+  title_zh: "盤枝回領格 盤枝内堂水聚 峯魁元玉[?]條 天三次一木星浮 氣之章蓋世"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0090-3.png
+  kind_hint: river
+  bbox: "0.08,0.10,0.50,0.52"
+  juan_marker: "續水龍經卷二"
+  notes: "большая спираль с глоссами 中宫酉 和 乙[?]卯 внутри; стих курсивом, значительная часть [?]"
+- id: SLJ-C-0090-4
+  volume: "續水龍經卷二"
+  leaf: 90
+  page: "91"
+  title_zh: "双彪飲水格 双彪飲水兩穴 孟[常]右有科 名右富而已"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0090-4.png
+  kind_hint: river
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "контур с двумя «головами тигра» и двумя 穴; глоссы 癸子 и 癸子[亥?] у 穴; стих курсивом, часть [?]"
+- id: SLJ-C-0091-1
+  volume: "續水龍經卷二"
+  leaf: 91
+  page: "92"
+  title_zh: "虬彪戲水格 虬彪戲水聚合 天星御街上局 金[祿]題名"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0091-1.png
+  kind_hint: river
+  bbox: "0.55,0.10,1.00,0.55"
+  juan_marker: "續水龍經卷二"
+  notes: "восьмёркообразный контур с 穴 и отдельной 穴-точкой на нижней дуге; 4-й иероглиф последней строки (祿/榜?) [?]"
+- id: SLJ-C-0091-2
+  volume: "續水龍經卷二"
+  leaf: 91
+  page: "92"
+  title_zh: "田龍[禎]水格 四彪春永[必]格 雅逢内堂潛隱 三秋公卿"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0091-2.png
+  kind_hint: river
+  bbox: "0.55,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "протока с 穴 и внешней петлёй; 3-й иероглиф названия (禎?) и часть стиха [?]"
+- id: SLJ-C-0091-3
+  volume: "續水龍經卷二"
+  leaf: 91
+  page: "92"
+  title_zh: "鳳凰轉翅格 鳳皇轉翅聲名 萬里朱紫盈門 少[年]及第"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0091-3.png
+  kind_hint: other
+  bbox: "0.08,0.10,0.50,0.60"
+  juan_marker: "續水龍經卷二"
+  notes: "крыло-«феникс» с 穴; 皇 в стихе (鳳皇); 2-й иероглиф последней строки (年/耳?) [?]"
+- id: SLJ-C-0091-4
+  volume: "續水龍經卷二"
+  leaf: 91
+  page: "92"
+  title_zh: "垂[彪]格 [彪]脉迃[?]隨水 上朝天曹司[?]政 銀[?]跣亭"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0091-4.png
+  kind_hint: river
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "округлый контур с крючком-«гнездом» и 穴 с глоссой 艮; большая часть стиха курсивом нечитаема [?]"
+- id: SLJ-C-0092-1
+  volume: "續水龍經卷二"
+  leaf: 92
+  page: "93"
+  title_zh: "上字格 上字龍[真?] 後托豐稔"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0092-1.png
+  kind_hint: confluence
+  bbox: "0.55,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "контур-иероглиф 上 с глоссой 兌 у 穴; 3–4-й иероглифы стиха [?]"
+- id: SLJ-C-0092-2
+  volume: "續水龍經卷二"
+  leaf: 92
+  page: "93"
+  title_zh: "黃牛餂尾格 黃牛餂尾穴在 近水子[恩]忠艮"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0092-2.png
+  kind_hint: river
+  bbox: "0.55,0.53,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "округлое «озеро-желвак» с изогнутым крючком и 穴; глосса у 穴: 兌辛[?]盟[?]亥[?]; 4-й иероглиф второй строки (恩/息?) [?]"
+- id: SLJ-C-0092-3
+  volume: "續水龍經卷二"
+  leaf: 92
+  page: "93"
+  title_zh: "印居木 穴水迢迢入巽[?]向上百[?] 口多清慎巡[?]仁都憲尊[?] 挨丙向[?]流戊只恐[?] 少[書]傳"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0092-3.png
+  kind_hint: river
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "извилистый контур с двумя 穴-глоссами (黃, 兌[?]); стих длинный, курсивный, читается плохо [?]"
+- id: SLJ-C-0092-4
+  volume: "續水龍經卷二"
+  leaf: 92
+  page: "93"
+  title_zh: "星月流行格 星月流行[映] 波光種百[程] 慶雲出人[祥] 第男吉三元 紫[產]皇[猊]峰 卿含天[陽]隱 大地"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0092-4.png
+  kind_hint: islands
+  bbox: "0.08,0.53,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "россыпь островков-точек вокруг протоки с двумя 穴; стих курсивом, значительная часть [?]"
+- id: SLJ-C-0093-1
+  volume: "續水龍經卷二"
+  leaf: 93
+  page: "94"
+  title_zh: "金盤玉水格 金盤出水点穴中心八風不動富貴長春"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0093-1.png
+  kind_hint: lake
+  bbox: "0.55,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "круглый «поднос» с 穴 в центре; стих курсивом"
+- id: SLJ-C-0093-2
+  volume: "續水龍經卷二"
+  leaf: 93
+  page: "94"
+  title_zh: "[万]字格 [万]字流神 值千金 乘龍有氣 奪利奪名"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0093-2.png
+  kind_hint: river
+  bbox: "0.55,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "Z-образный ход с глоссой у 穴 (читается плохо: 癸[筆?]成 [?]); 1-й иероглиф названия (万/乃?) [?]"
+- id: SLJ-C-0093-3
+  volume: "續水龍經卷二"
+  leaf: 93
+  page: "94"
+  title_zh: "之字格 之字水格來龍 喜將朱紫[?]惟 富有金玉"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0093-3.png
+  kind_hint: river
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "зигзаг-«иероглиф 之» с глоссами 墩 на русле и 艮 у 穴; 4–5-й иероглифы второй строки [?]"
+- id: SLJ-C-0093-4
+  volume: "續水龍經卷二"
+  leaf: 93
+  page: "94"
+  title_zh: "也字格 也字畔鈎 富貴堪求 水拖真龍 未吉先凶"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0093-4.png
+  kind_hint: river
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "крюк-«иероглиф 也» с 穴 и глоссой 巳(?); 未 в стихе написано похоже на 禾"
+- id: SLJ-C-0094-1
+  volume: "續水龍經卷二"
+  leaf: 94
+  page: "95"
+  title_zh: "病中職秀格 陽水浩陽四無 關阻龍未真的 蘸水百[堆?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0094-1.png
+  kind_hint: lake
+  bbox: "0.55,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "округлый водоём с крюком и 穴; 1-й и 3-й иероглифы названия (病/瘦, 職/獻?) [?]; конец стиха вне полулиста [?]"
+- id: SLJ-C-0094-2
+  volume: "續水龍經卷二"
+  leaf: 94
+  page: "95"
+  title_zh: "巨門[土]宿格 巨門土宿寧 重不純挾金 点化富貴宏 涉"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0094-2.png
+  kind_hint: other
+  bbox: "0.55,0.53,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "T-образное раздвоение; глоссы 南 и 艮 внутри контура; 3-й иероглиф названия (土/工?) [?]"
+- id: SLJ-C-0094-3
+  volume: "續水龍經卷二"
+  leaf: 94
+  page: "95"
+  title_zh: "蛟彪卧水格 蛟彪卧水旋身 蛟彪卧[?]入巽 聚氣[?]入巽 丁為官極易"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0094-3.png
+  kind_hint: river
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "разветвление с большой петлёй-«логовом» и 穴-спиралью; середина стиха [?]"
+- id: SLJ-C-0094-4
+  volume: "續水龍經卷二"
+  leaf: 94
+  page: "95"
+  title_zh: "靈[?]濟倉格 靈[漬?]倉水 香砂艮[?]孫 伶俐[?]衣此豆"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0094-4.png
+  kind_hint: confluence
+  bbox: "0.08,0.53,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "сложное раздвоение с 穴-шишкой и глоссой 坎; 2-й иероглиф названия и часть стиха [?]"
+- id: SLJ-C-0095-1
+  volume: "續水龍經卷二"
+  leaf: 95
+  page: "96"
+  title_zh: "九曲横行格 横行九曲名揚邦囯 翰苑文章太學受祿"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0095-1.png
+  kind_hint: river
+  bbox: "0.55,0.10,1.00,0.55"
+  juan_marker: "續水龍經卷二"
+  notes: "вертикальная девятиколенная меандровая лента с 穴; 囯 — вариант 國"
+- id: SLJ-C-0095-2
+  volume: "續水龍經卷二"
+  leaf: 95
+  page: "96"
+  title_zh: "边水边龙格 边水边龙左右雷 回逆缠[兮]武食禄千钟"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0095-2.png
+  kind_hint: river
+  bbox: "0.55,0.53,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "двойная прикатная лука с 穴; названия и стих в упрощённых формах (边,龙); иероглиф после 缠 (兮?) [?]"
+- id: SLJ-C-0095-3
+  volume: "續水龍經卷二"
+  leaf: 95
+  page: "96"
+  title_zh: "金鼎格 金鼎烟浮受氣 悠之雲作案[逢?]仙岛"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0095-3.png
+  kind_hint: confluence
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "вертикальная протока с боковым карманом и 穴-точкой; 岛 в упрощённой форме; иероглиф после 案 [?]"
+- id: SLJ-C-0095-4
+  volume: "續水龍經卷二"
+  leaf: 95
+  page: "96"
+  title_zh: "印笏双全格 三台作业 玉几为朝 印笏在左 金衔取高"
+  title_read: sure
+  has_caption: true
+  crop: crops/SLJ-C-0095-4.png
+  kind_hint: confluence
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "горизонтальная протока с тремя «бусинами» и языками-«笏»; 穴 с глоссой 五[?]; 双,业,为,衔 в упрощённых формах"
+- id: SLJ-C-0096-1
+  volume: "續水龍經卷三"
+  leaf: 96
+  page: "97"
+  title_zh: "靈芝育秀格 靈芝育秀魁元及第印笏不周順勢力細"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0096-1.png
+  kind_hint: lake
+  bbox: "0.55,0.10,1.00,0.55"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: округлый контур с крюком; глоссы 兌 и 辛 у 穴; нумерация страниц сквозная 卷二–卷三 (十九); 5-й иероглиф второй строки (不周?) [?]"
+- id: SLJ-C-0096-2
+  volume: "續水龍經卷三"
+  leaf: 96
+  page: "97"
+  title_zh: "玉街三級格 玉街三級 翻貝逆[疊] 活水纏龙 金門倚滿"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0096-2.png
+  kind_hint: river
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: прямоугольный контур с гребнем-«ступенями» и 穴; 龙 в упрощённой форме; часть стиха [?]"
+- id: SLJ-C-0096-3
+  volume: "續水龍經卷二"
+  leaf: 96
+  page: "97"
+  title_zh: "倒挂格 旋[負]倒挂桂 藏車馬[龙?] 逢六秀聲名 天下"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0096-3.png
+  kind_hint: river
+  bbox: "0.55,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "нижний правый блок: S-контур с «подвешенным» крюком и 穴; корешок этой половины: 卷二 二十 (нумерация сквозная); часть стиха [?]"
+- id: SLJ-C-0096-4
+  volume: "續水龍經卷二"
+  leaf: 96
+  page: "97"
+  title_zh: "鈇印格 鈇印三廵爲臺 司憲[揚?]軸左前 藩垣督薦"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0096-4.png
+  kind_hint: confluence
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "нижний левый блок: протока с «печатью»-островками и 穴 с глоссой 亥[?]; 4-й иероглиф второй строки (揚?) [?]"
+- id: SLJ-C-0097-1
+  volume: "續水龍經卷三"
+  leaf: 97
+  page: "98"
+  title_zh: "印綬格[断]仝上"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0097-1.png
+  kind_hint: confluence
+  bbox: "0.55,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: контур с двумя глоссами-«печатями» 印 и 穴; 4-й иероглиф названия (断?) [?]"
+- id: SLJ-C-0097-2
+  volume: "續水龍經卷二"
+  leaf: 97
+  page: "98"
+  title_zh: "葫蘆格 葫芦水 注千年 [狀?]过富 貴绵[是?] 通仙[監?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0097-2.png
+  kind_hint: river
+  bbox: "0.55,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "нижний правый блок: изогнутая протока-«горлянка» с 穴 и глоссой 庚; стих курсивом, читается плохо [?]; корешок половины: 卷二 二十二"
+- id: SLJ-C-0097-3
+  volume: "續水龍經卷三"
+  leaf: 97
+  page: "98"
+  title_zh: "出水莲花格 出[水]莲花穴[葵?] 休美为官近帝 名播京华"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0097-3.png
+  kind_hint: islands
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: «лотос» из островков-лепестков вокруг 穴; 3-й иероглиф второй строки [?]"
+- id: SLJ-C-0097-4
+  volume: "續水龍經卷二"
+  leaf: 97
+  page: "98"
+  title_zh: "縷船格 縷船出水 富而无比 泊在湖[边] 縷笏朝天"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0097-4.png
+  kind_hint: lake
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "нижний левый блок: «корабль» с зубчатым бортом и глоссой 中庚兌[?]; 4-й иероглиф четвёртой строки (边/过?) [?]"
+- id: SLJ-C-0098-1
+  volume: "續水龍經卷二"
+  leaf: 98
+  page: "99"
+  title_zh: "羅帶格 風吹羅帶 龙真水[怪?] 天[小]洋朝 為官十代"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0098-1.png
+  kind_hint: river
+  bbox: "0.55,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷二"
+  notes: "верхний правый блок: гребень-«пояс» с двумя островками и 穴; глоссы 庚兌 и 庚[?]子 у 穴; 3-я строка стиха [?]"
+- id: SLJ-C-0098-2
+  volume: "續水龍經卷三"
+  leaf: 98
+  page: "99"
+  title_zh: "金水合形格 金水合形峽[陣?] 今明諸水尽朝 琴劍列星 先文後武 点法演真"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0098-2.png
+  kind_hint: confluence
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: крюк с боковым заливом и 穴; 2-й иероглиф второй строки (陣?) [?]"
+- id: SLJ-C-0098-3
+  volume: "續水龍經卷三"
+  leaf: 98
+  page: "99"
+  title_zh: "海螺玩月格 海螺玩月功名显達 月[婚]天心風流豪杰"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0098-3.png
+  kind_hint: confluence
+  bbox: "0.55,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: залив-«улитка» с островками и 穴 с глоссой 巽; 2-й иероглиф второй строки (婚?) [?]; 显 в упрощённой форме"
+- id: SLJ-C-0098-4
+  volume: "續水龍經卷二"
+  leaf: 98
+  page: "99"
+  title_zh: "耳形奇格 耳[朵]奇形浮 佰[泊?]潮溝西流 交金插禄天[?]生"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0098-4.png
+  kind_hint: river
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷二"
+  notes: "нижний левый блок: «ухо» с 穴 и глоссой 甲; 1-й иероглиф второй строки (朵?) и конец стиха [?]"
+- id: SLJ-C-0099-1
+  volume: "續水龍經卷二"
+  leaf: 99
+  page: "100"
+  title_zh: "采母連珠格 采母連珠[秀] 而无比 世出魁元 翰林高第"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0099-1.png
+  kind_hint: river
+  bbox: "0.55,0.10,1.00,0.51"
+  juan_marker: "續水龍經卷二終"
+  notes: "верхняя половина — последняя страница 卷二 (корешок: 卷二 廿五); у левого поля вертикально 續水龍經卷二終; извилистая «жемчужная нить» с 穴 и глоссой 甲寅; 5-й иероглиф первой строки (秀?) [?]"
+- id: SLJ-C-0099-2
+  volume: "續水龍經卷三"
+  leaf: 99
+  page: "100"
+  title_zh: "游魚戲水格 游魚戲水 酒對明珠 天生一合 富貴[達?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0099-2.png
+  kind_hint: confluence
+  bbox: "0.53,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижняя половина — начало 卷三 (корешок: 卷三 一, в середине полосы заголовок 續水龍經卷三); «рыба» с круглой чешуйкой-гнездом и 穴; последний иероглиф стиха [?]"
+- id: SLJ-C-0099-3
+  volume: "續水龍經卷三"
+  leaf: 99
+  page: "100"
+  title_zh: "西蛟賽月格 西蛟賽月 蛟[妾]相迎 全功天下 凌閣標名"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0099-3.png
+  kind_hint: confluence
+  bbox: "0.08,0.52,0.53,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "«дракон» с веером лучей и 穴; ряд глосс направлений у воды: 艮寅甲卯乙辰巽; 2-й иероглиф второй строки стиха [?]"
+- id: SLJ-C-0100-1
+  volume: "續水龍經卷三"
+  leaf: 100
+  page: "101"
+  title_zh: "琴書格 琴書出 兜上[茲] 五車[鳳] 派才子 逆藝天蹤"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0100-1.png
+  kind_hint: confluence
+  bbox: "0.53,0.10,1.00,0.51"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: «цитра и книги» с 内堂 и 穴-глоссой 子; подписи-ярлыки вокруг 穴 (перечислены в названии), часть [?]; внизу полосы наборская пометка издателя: 卷三原書缺第 4 面 (в оригинале отсутствует 4-я страница 卷三)"
+- id: SLJ-C-0100-2
+  volume: "續水龍經卷三"
+  leaf: 100
+  page: "101"
+  title_zh: "眠螺吸水格 眠螺吸水木 星横聚六映 湖光當貴永 邑"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0100-2.png
+  kind_hint: lake
+  bbox: "0.53,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: «улитка» с 穴 и стулом-гнездом; стих курсивом (螺/螟? и др.) [?]"
+- id: SLJ-C-0100-3
+  volume: "續水龍經卷三"
+  leaf: 100
+  page: "101"
+  title_zh: "乙字格 乙字入[懷]不怕斜惡 穴有情富貴[數]代"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0100-3.png
+  kind_hint: river
+  bbox: "0.08,0.10,0.50,0.51"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: S-«иероглиф 乙» с глоссой 兌; 2-й иероглиф второй строки и 7-й третьей [?]"
+- id: SLJ-C-0100-4
+  volume: "續水龍經卷三"
+  leaf: 100
+  page: "101"
+  title_zh: "鯉魚躍水格 鯉魚躍水神童及第 逆則鰲[科]変順[連]起"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0100-4.png
+  kind_hint: river
+  bbox: "0.08,0.51,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: русло-«карп» с 穴; конец стиха курсивом [?]"
+- id: SLJ-C-0101-1
+  volume: "續水龍經卷三"
+  leaf: 101
+  page: "102"
+  title_zh: "九曲超朝格 九曲超朝極品官[員]曲而[西?]不聚清秀百[現?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0101-1.png
+  kind_hint: river
+  bbox: "0.53,0.10,1.00,0.55"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: девятиколенный меандр с 穴; глоссы 巽, 壬子[寅?] и 亥 по углам; часть стиха [?]"
+- id: SLJ-C-0101-2
+  volume: "續水龍經卷三"
+  leaf: 101
+  page: "102"
+  title_zh: "回勢乘龙格 回勢乘龙宰輔 名公魁元及第 女學英雄"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0101-2.png
+  kind_hint: river
+  bbox: "0.53,0.53,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: двойная спираль с 穴 и глоссой 艮; 龙 в упрощённой форме; 1-й иероглиф четвёртой строки (第?) вне кадра стиха [?]"
+- id: SLJ-C-0101-3
+  volume: "續水龍經卷三"
+  leaf: 101
+  page: "102"
+  title_zh: "文筆補天格 玉几出帳 陰陽相[向?] 玄筆補天 尚書卿相"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0101-3.png
+  kind_hint: lake
+  bbox: "0.08,0.10,0.50,0.55"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: большая вода с глоссой 太湖 (озеро Тайху!) и «гребнем-кистью» сверху; 巽 + три 穴-точки; подписи-ярлыки перечислены в названии, часть [?]"
+- id: SLJ-C-0101-4
+  volume: "續水龍經卷三"
+  leaf: 101
+  page: "102"
+  title_zh: "藍[彪]深隱格 藍彪深隱真陽内運 男儀卿相 女[冊?]帝[妃?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0101-4.png
+  kind_hint: river
+  bbox: "0.08,0.53,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: S-спираль с глоссой 寅艮(?) у 穴; 2-й иероглиф названия и конец стиха [?]"
+- id: SLJ-C-0102-1
+  volume: "續水龍經卷三"
+  leaf: 102
+  page: "103"
+  title_zh: "伏虎埋牙格 伏虎埋牙[彪?] 六世[潜]功名 显達破敵成家"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0102-1.png
+  kind_hint: confluence
+  bbox: "0.53,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: контур-«тигр» с гнездом и 穴; глоссы 金 и 水 у пасти; 3-й иероглиф первой строки и 3-й второй [?]; 显 в упрощённой форме"
+- id: SLJ-C-0102-2
+  volume: "續水龍經卷三"
+  leaf: 102
+  page: "103"
+  title_zh: "九曲朝堂格 九曲朝堂極品文章 横[水]点前尚書侍郎"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0102-2.png
+  kind_hint: river
+  bbox: "0.53,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: девятиколенный меандр с 穴 и глоссой 辛(幸?); 2-й иероглиф третьей строки (水/木?) [?]"
+- id: SLJ-C-0102-3
+  volume: "續水龍經卷三"
+  leaf: 102
+  page: "103"
+  title_zh: "雌雄環抱格 雌雄環抱 雌雄皆[?]托[週?] 遮穴[扦?]金腹 富貴何疑"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0102-3.png
+  kind_hint: confluence
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: двойной охват с двумя 穴 и пунктирной «иглой» к глоссе [?][?]衙(?); средние иероглифы стиха [?]"
+- id: SLJ-C-0102-4
+  volume: "續水龍經卷三"
+  leaf: 102
+  page: "103"
+  title_zh: "崔胚穿針格 宅脉穿針巧 時人那得知 三[?]結金穴 未宿土胎奇 依得神仙法 富足万千資"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0102-4.png
+  kind_hint: river
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: «игла»-язык с 穴 и глоссой 此趾兇用[?]; 1-й иероглиф названия (崔/雀?) и часть стиха [?]"
+- id: SLJ-C-0103-1
+  volume: "續水龍經卷三"
+  leaf: 103
+  page: "104"
+  title_zh: "包藏格 天[春]色藏 砂明秀[?]長 愛丁[?]二[?] 始[?]微[?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0103-1.png
+  kind_hint: lake
+  bbox: "0.53,0.09,1.00,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: округлое гнездо с кольцом-островом и 穴 с глоссой 乾子[?]; 1-й иероглиф названия (包/色?) и значительная часть стиха [?]"
+- id: SLJ-C-0103-2
+  volume: "續水龍經卷三"
+  leaf: 103
+  page: "104"
+  title_zh: "雙龍[鯉]水格 雙龍[鯉]水外 氣周全後[宫?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0103-2.png
+  kind_hint: confluence
+  bbox: "0.53,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: два вложенных контура с 穴 в нижнем; 3-й иероглиф названия и конец стиха [?]"
+- id: SLJ-C-0103-3
+  volume: "續水龍經卷三"
+  leaf: 103
+  page: "104"
+  title_zh: "[逐]旺棄衰格 長生水到旺[龙?]一代尚書百福[便?] 子孫纓簪三代富入丁[吕?]熾長安隆"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0103-3.png
+  juan_marker: "續水龍經卷三"
+  bbox: "0.08,0.09,0.50,0.53"
+  notes: "верхний левый блок: разветвление с глоссами 木, 丁 и 兌 и 穴; 1-й иероглиф названия (逐/迎?) и часть стиха [?]"
+- id: SLJ-C-0103-4
+  volume: "續水龍經卷三"
+  leaf: 103
+  page: "104"
+  title_zh: "双龙共体格 双龙共体四水 遇来富貴 两穴[武?]西穴 南"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0103-4.png
+  kind_hint: confluence
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: две сплетённые петли с двумя 穴; стих и порядок колонок плохо читаются [?]"
+- id: SLJ-C-0104-1
+  volume: "續水龍經卷三"
+  leaf: 104
+  page: "105"
+  title_zh: "陰陽相標格 陰陽相標 印笏相交 状元榜眼 極品[?]朝"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0104-1.png
+  kind_hint: confluence
+  bbox: "0.53,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: пояс-протока с круглым «печатным» гнездом и 穴 с глоссой 艮; 4-й иероглиф последней строки [?]"
+- id: SLJ-C-0104-2
+  volume: "續水龍經卷三"
+  leaf: 104
+  page: "105"
+  title_zh: "疊陣龙形格 疊陣龙[玄]掌 送迎实有情 順逆[墻?][京?] 峡深藏喜易 寻得之九玉 靈自与善[艮?] 乘青黄何[?] 是諸[?]紫 更盈門"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0104-2.png
+  kind_hint: islands
+  bbox: "0.53,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: гребёнка «террас» с овальным гнездом и 穴;龙 в упрощённой форме; стих курсивом, значительная часть нечитаема [?]"
+- id: SLJ-C-0104-3
+  volume: "續水龍經卷三"
+  leaf: 104
+  page: "105"
+  title_zh: "白象捲湖格 白象[参?]湖[遂?]水相扶 男女清秀名[布?]皇都"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0104-3.png
+  kind_hint: lake
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: большой водоём-«слон» с 穴 и глоссами 巽, 辛[?]; 3-й иероглиф названия и часть стиха [?]"
+- id: SLJ-C-0104-4
+  volume: "續水龍經卷三"
+  leaf: 104
+  page: "105"
+  title_zh: "回龙顧祖格 回龙[頋?]祖[調?]法相 宜内堂水聚[龙?][飞?]发 天[衢?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0104-4.png
+  kind_hint: river
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: «возвращающийся дракон» с 穴 и глоссой 乾[?]子[?]; стих курсивом [?]"
+- id: SLJ-C-0105-1
+  volume: "續水龍經卷三"
+  leaf: 105
+  page: "106"
+  title_zh: "天衢献印格 天衢献印土星方正 經緯錢[粮?][明?]运順"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0105-1.png
+  kind_hint: confluence
+  bbox: "0.53,0.10,1.00,0.52"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: T-образный крест с «печатями»-гнёздами и 穴; часть стиха [?]"
+- id: SLJ-C-0105-2
+  volume: "續水龍經卷三"
+  leaf: 105
+  page: "106"
+  title_zh: "長蛇赶蛤格 長蛇赶蛤来 龙特達穴得 其真富貴心發"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0105-2.png
+  kind_hint: river
+  bbox: "0.53,0.51,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: S-образная «змея» с гнездом и 穴; стих курсивом (得/待?) [?]"
+- id: SLJ-C-0105-3
+  volume: "續水龍經卷三"
+  leaf: 105
+  page: "106"
+  title_zh: "倒挂瓊[薦?]格 倒挂瓊筵 氣隱湖边 逆水洗[法?] 笙歌橋[起?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0105-3.png
+  kind_hint: river
+  bbox: "0.08,0.10,0.50,0.52"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: горизонтальные «пальцы-струны» с двусторонними hook; 4-й иероглиф названия и часть стиха [?]"
+- id: SLJ-C-0105-4
+  volume: "續水龍經卷三"
+  leaf: 105
+  page: "106"
+  title_zh: "雁落池湖格 雁落池湖穴顯 羽林游魚点[?] 武[柄?]文[銜?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0105-4.png
+  kind_hint: lake
+  bbox: "0.08,0.51,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: водоём с «гусём»-гнездом и несколькими 穴; глоссы 巳 甲(中?) 乙 у воды; конец стиха [?]"
+- id: SLJ-C-0106-1
+  volume: "續水龍經卷三"
+  leaf: 106
+  page: "107"
+  title_zh: "順龙随水格 順龙随水 陰陽[略?]爻 堤宿逆受 必産英豪"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0106-1.png
+  kind_hint: river
+  bbox: "0.53,0.10,1.00,0.52"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: S-образная протока с 穴 и глоссой 丙; 龙 в упрощённой форме; 2-й иероглиф второй строки [?]"
+- id: SLJ-C-0106-2
+  volume: "續水龍經卷三"
+  leaf: 106
+  page: "107"
+  title_zh: "猿精[斗?]格 猿猴礼斗金 車紫纏榜[努?] 在前銓衡大受"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0106-2.png
+  kind_hint: islands
+  bbox: "0.08,0.10,0.50,0.52"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: «обезьяна» с множеством мелких островков и 穴; 4-й иероглиф названия и часть стиха [?]"
+- id: SLJ-C-0106-3
+  volume: "續水龍經卷三"
+  leaf: 106
+  page: "107"
+  title_zh: "金鎖重圍格 金鎖重圍 [远?]順堪安 富而好礼 子[行?]鵝班"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0106-3.png
+  kind_hint: river
+  bbox: "0.53,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: вилка-«замок» с цепочкой 穴; глосса 兌[?]成 у нижнего 穴; 1-й иероглиф второй строки и часть последней [?]"
+- id: SLJ-C-0106-4
+  volume: "續水龍經卷三"
+  leaf: 106
+  page: "107"
+  title_zh: "冠笏朝天格 冠笏朝天 印浮水南 白首加封 [联?]居内殿"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0106-4.png
+  kind_hint: lake
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: «шапка» с гнёздами-табличками и 穴; глосса 辛[?]乙 у 穴; 1-й иероглиф последней строки [?]"
+- id: SLJ-C-0107-1
+  volume: "續水龍經卷三"
+  leaf: 107
+  page: "108"
+  title_zh: "四水朝元格 四水[多?]歸印 水科流年值 必過堪嗟[若?] 得星子高照 曜福[?]奇 貴而奇"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0107-1.png
+  kind_hint: confluence
+  bbox: "0.53,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: крестообразное раздвоение с тремя 穴 и глоссой 甲; 2-й иероглиф второй строки и часть стиха [?]"
+- id: SLJ-C-0107-2
+  volume: "續水龍經卷三"
+  leaf: 107
+  page: "108"
+  title_zh: "織女排梭格 織女排梭初[姿?] 奔波三五[二梭?] 孝子登科"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0107-2.png
+  kind_hint: river
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: двойной гребень-«ткацкий челнок» с 穴 и глоссой 庚(兌?); 4-й иероглиф второй строки [?]"
+- id: SLJ-C-0107-3
+  volume: "續水龍經卷三"
+  leaf: 107
+  page: "108"
+  title_zh: "[趁?]環虎拖格 [龙?]慌交[?] [班?]格外[堪?]谗 内静外[勳?] 其地百用"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0107-3.png
+  kind_hint: river
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: вложенный прямоугольный контур с 穴 и рядом глосс 艮丑癸壬[子?] под 穴; 1-й иероглиф названия и большая часть стиха [?]"
+- id: SLJ-C-0107-4
+  volume: "續水龍經卷三"
+  leaf: 107
+  page: "108"
+  title_zh: "二水夹龙格 二水夹[龙?] 多言少[?] 前有印業 位至三公"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0107-4.png
+  kind_hint: confluence
+  bbox: "0.53,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: парные петли с 穴-гнёздами; глосса 霹[雳?]/霸 у воды;夹 в упрощённой форме; часть стиха [?]"
+- id: SLJ-C-0108-1
+  volume: "續水龍經卷三"
+  leaf: 108
+  page: "109"
+  title_zh: "龙虎相對格 龙虎[文?]加開[闔?] 名[家?]又星高大 世出英[華?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0108-1.png
+  kind_hint: confluence
+  bbox: "0.53,0.10,1.00,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний правый блок: круглая спираль с крюком и 穴;龙 в упрощённой форме; часть стиха [?]"
+- id: SLJ-C-0108-2
+  volume: "續水龍經卷三"
+  leaf: 108
+  page: "109"
+  title_zh: "御馬出躍格 御馬出躍金[刀?] 相老公在其[纓?] 潭上揚名"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0108-2.png
+  kind_hint: lake
+  bbox: "0.08,0.10,0.50,0.53"
+  juan_marker: "續水龍經卷三"
+  notes: "верхний левый блок: «лошадь» с островками и 穴; глосса 乾[?] у 穴; 6-й иероглиф второй строки и 6-й третьей [?]"
+- id: SLJ-C-0108-3
+  volume: "續水龍經卷三"
+  leaf: 108
+  page: "109"
+  title_zh: "犀牛望月格 犀牛望月少年[豁?] 達[寒?]水超朝文章 奇[拔?]"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0108-3.png
+  kind_hint: lake
+  bbox: "0.08,0.52,0.50,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний левый блок: «носорог под луной» с 穴 и глоссой 艮; у воды ряд глосс 艮…寅甲卯 [?]; часть стиха [?]"
+- id: SLJ-C-0108-4
+  volume: "續水龍經卷三"
+  leaf: 108
+  page: "109"
+  title_zh: "蜂腰過峡格 蜂腰過峡[夸?] 氣鐘灵穴分 緩急四海揚名"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0108-4.png
+  kind_hint: river
+  bbox: "0.53,0.52,1.00,1.00"
+  juan_marker: "續水龍經卷三"
+  notes: "нижний правый блок: «пчелиная талия» с гнездом и 穴; глосса 艮[?] у 穴; 5-й иероглиф второй строки [?]"
+- id: SLJ-C-0109-1
+  volume: "續水龍經卷三"
+  leaf: 109
+  page: "110"
+  title_zh: "金關衛班格 金關衛班龙虎 相立鞍封侯 轅門社令"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0109-1.png
+  kind_hint: confluence
+  bbox: "0.55,0.10,1.00,0.52"
+  juan_marker: "續水龍經卷三終"
+  notes: "последняя страница 卷三 (корешок: 卷三 二十); у левого поля вертикально 續水龍經卷三終; диаграмма с 穴-гнёздами и глоссами 庚酉辛戌[蛇?] и 卯中寅艮;龙 в упрощённой форме; нижняя половина листа — текст 續水龍經第四卷總論 (корешок: 卷四 一), без диаграмм"
+- id: SLJ-C-0109-2
+  volume: "續水龍經卷三"
+  leaf: 109
+  page: "110"
+  title_zh: "日月金[壁]格 日月合璧 四势[九?]藏 只在其中 [燮?]理陰陽"
+  title_read: unsure
+  has_caption: true
+  crop: crops/SLJ-C-0109-2.png
+  kind_hint: other
+  bbox: "0.08,0.10,0.50,0.52"
+  juan_marker: "續水龍經卷三終"
+  notes: "«солнце и луна» — двойной полукруг с 穴; 壁 в названии (стандартно 璧); 3-й иероглиф второй строки и 1-й четвёртой [?]"
