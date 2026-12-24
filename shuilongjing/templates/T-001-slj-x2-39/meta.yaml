@@ -1,0 +1,13 @@
+# meta.yaml — каталог-метаданные шаблона (поле verdict — для Гермеса и отчётов)
+schema: slj_template_meta/1
+template: T-001
+renumber_note: ревизия 3 (23.12) — X2-39 перенумерован в T-005 (нумерация едина для трёх
+  репозиториев); каталог переименовать в T-005-slj-x2-39 при следующем пересчёте шаблонов
+renumber_to: T-005
+source_form: SLJ-X2-39
+title_zh: 水母連珠格
+verdict: 大吉
+verdict_basis: стих формы
+verdict_quote: 「水母連珠秀而無比，世出魁元翰林高第」
+verdict_ref: captions/SLJ-X2-39.md
+city_example: null   # искать реки с цепочкой плёсов/проточных озёр по одному руслу
