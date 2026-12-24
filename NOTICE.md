@@ -41,3 +41,4 @@ Source Library, https://sourcelibrary.org/book/<slug>.
 на вырезки не распространяется** — они приводятся как reproduction of public-domain
 material с указанием источника. Транскрипции и указатель (`index*.yaml`, `captions/`,
 `for_templates/`) — наш текст под CC BY 4.0.
+- Legge, "The Shû King / Shih King / Hsiao King" (SBE vol.3, 1879) — «Confucian canon: Great Plan 洪範, Mandate of Heaven odes, Classic of Filial Piety (burial divination)»
