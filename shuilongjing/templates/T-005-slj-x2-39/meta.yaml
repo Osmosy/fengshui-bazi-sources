@@ -8,3 +8,6 @@ verdict_basis: стих формы
 verdict_quote: 「水母連珠秀而無比，世出魁元翰林高第」
 verdict_ref: captions/SLJ-X2-39.md
 city_example: null   # искать реки с цепочкой плёсов/проточных озёр по одному руслу
+compass_mark: 甲寅   # ≈60–75°; метка у 穴 на листе X2-39 (captions/SLJ-X2-39.md);
+                     # 理氣 — в поиске по форме не используется
+                     # (то же поле в vector-water-dragon templates/T-005/meta.yaml)
