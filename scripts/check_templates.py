@@ -5,7 +5,7 @@
 
 - `graph.json` читается и содержит обязательные ключи; координаты всех узлов и краёв в 0…1;
 - на каждый край есть узлы, на которые он ссылается (если ссылается), и есть ровно одна 穴;
-- `mask.png` совпадает с маской, пересчитанной из графа: шаблон воспроизводим, а не нарисован руками;
+- `mask.png` совпадает по пикселям с маской, пересчитанной из графа: шаблон воспроизводим, а не нарисован руками;
 - маска не пустая и не залитая: доля воды в разумных пределах;
 - у формы с «жемчужинами» число бусин совпадает с заявленным в графе.
 
@@ -20,6 +20,8 @@ import json
 import sys
 import tempfile
 from pathlib import Path
+
+from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATES = ROOT / "shuilongjing" / "templates"
@@ -97,7 +99,9 @@ def check_template(directory: Path, renderer) -> list[str]:
         problems.append(f"{directory.name}: в графе заявлено {graph['beads']} жемчужин, "
                         f"нарисовано {len(beads)}")
 
-    # маска: пересчитать во временный каталог и сравнить побайтово
+    # маска: пересчитать во временный каталог и сравнить по пикселям
+    # (байты PNG зависят от версии Pillow/zlib — побайтовое сравнение ложно падает
+    # на машинах с другим окружением при одинаковой картинке)
     mask_path = directory / "mask.png"
     if not mask_path.exists():
         problems.append(f"{directory.name}: нет mask.png")
@@ -105,9 +109,19 @@ def check_template(directory: Path, renderer) -> list[str]:
     with tempfile.TemporaryDirectory() as tmp:
         fresh = Path(tmp) / "mask.png"
         water = renderer.draw_mask(graph, 512, fresh)
-        if fresh.read_bytes() != mask_path.read_bytes():
+        stored = Image.open(mask_path).convert("L")
+        rendered = Image.open(fresh).convert("L")
+        if stored.size != rendered.size:
             problems.append(f"{directory.name}: mask.png не совпадает с маской из graph.json "
-                            f"(пересчитайте render_template.py)")
+                            f"(размер {stored.size} против {rendered.size}; "
+                            f"пересчитайте render_template.py)")
+        else:
+            diff = ImageChops.difference(stored, rendered)
+            bad_pixels = sum(diff.histogram()[1:])  # все пиксели с ненулевой разницей
+            if bad_pixels:
+                problems.append(f"{directory.name}: mask.png не совпадает с маской из "
+                                f"graph.json: отличаются {bad_pixels} пикс. "
+                                f"(пересчитайте render_template.py)")
         if not (MIN_WATER <= water <= MAX_WATER):
             problems.append(f"{directory.name}: доля воды {water:.1%} вне разумных пределов "
                             f"{MIN_WATER:.0%}…{MAX_WATER:.0%}")
